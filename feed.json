@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T21:00:02+09:00",
+  "generatedAt": "2026-12-01T06:00:04+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-11-30T21:00:02+09:00",
+      "fetchedAt": "2026-12-01T06:00:04+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,7 +14,7 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-11-30T21:00:02+09:00",
+      "fetchedAt": "2026-12-01T06:00:04+09:00",
       "itemCount": 843,
       "error": null
     },
@@ -22,7 +22,7 @@
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-11-30T21:00:02+09:00",
+      "fetchedAt": "2026-12-01T06:00:04+09:00",
       "itemCount": 9,
       "error": null
     }
@@ -10991,55 +10991,6 @@
         {
           "label": "문의",
           "value": "교육체육과/0313900784"
-        }
-      ]
-    },
-    {
-      "id": "gov24:402000000126",
-      "source": "gov24",
-      "category": "benefit",
-      "title": "군포시 청년 전월세 보증금 대출이자 지원",
-      "org": "경기도 군포시",
-      "kind": "현금",
-      "region": {
-        "sido": "경기도",
-        "sigungu": "군포시",
-        "scope": "local"
-      },
-      "postedDate": "2024-02-13",
-      "apply": {
-        "status": "date",
-        "startDate": "2026-10-12",
-        "startTime": null,
-        "endDate": "2026-10-30",
-        "endTime": null,
-        "raw": "2026.10.12~2026.10.30"
-      },
-      "announce": null,
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": 19,
-        "ageMax": 39,
-        "ageKnown": true,
-        "note": "나이 외 자격은 원문에서 확인"
-      },
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116910&bnefType=all&svcId=402000000126",
-      "applyUrl": null,
-      "summary": "기준중위소득 180% 이하 무주택세대구성 청년에게 전월세 보증금 대출이자 지원",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "지원 내용",
-          "value": "전월세 보증금 대출잔액의 1%, 연 최대 100만원(최대 4회) 지원"
-        },
-        {
-          "label": "신청 방법",
-          "value": "방문신청"
-        },
-        {
-          "label": "문의",
-          "value": "주택정책과/031-390-0763"
         }
       ]
     },
@@ -24405,6 +24356,55 @@
         "note": "나이 외 자격은 원문에서 확인"
       },
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2179119&bnefType=all&svcId=560000000144",
+      "applyUrl": null,
+      "summary": "관내공공임대주택(송우파인빌, 행복주택)에 거주하는 청년·신혼부부에게 주거비 지원",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "○ 대상주택: 청년, 신혼부부 대상으로 공급하는 공공임대주택(송우파인빌, 포애뜰·신읍동 행복주택)\n※ 단, 송우파인빌의 경우 2026년 1월 이전 입주자만 신청 가능(2026년 1월 이후 신규 입주자는 임대보증금으로 신청)\n○ 지원내용\n- 월 임대료 50% 지원(최대 10만원)"
+        },
+        {
+          "label": "신청 방법",
+          "value": "방문신청"
+        },
+        {
+          "label": "문의",
+          "value": "주택과/031-538-2939"
+        }
+      ]
+    },
+    {
+      "id": "gov24:560000000145",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "포천시 청년·신혼부부 공공임대주택 주거비 지원(월 임대료)(기 선정자 신청)",
+      "org": "경기도 포천시",
+      "kind": "현금",
+      "region": {
+        "sido": "경기도",
+        "sigungu": "포천시",
+        "scope": "local"
+      },
+      "postedDate": "2026-11-20",
+      "apply": {
+        "status": "date",
+        "startDate": "2026-12-01",
+        "startTime": null,
+        "endDate": "2026-12-10",
+        "endTime": null,
+        "raw": "2026.12.01~2026.12.10"
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 19,
+        "ageMax": null,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191620&bnefType=all&svcId=560000000145",
       "applyUrl": null,
       "summary": "관내공공임대주택(송우파인빌, 행복주택)에 거주하는 청년·신혼부부에게 주거비 지원",
       "changed": null,
