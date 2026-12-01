@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T21:00:05+09:00",
+  "generatedAt": "2026-12-02T06:00:01+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-01T21:00:05+09:00",
+      "fetchedAt": "2026-12-02T06:00:01+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,16 +14,16 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-01T21:00:05+09:00",
-      "itemCount": 843,
+      "fetchedAt": "2026-12-02T06:00:01+09:00",
+      "itemCount": 840,
       "error": null
     },
     {
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-01T21:00:05+09:00",
-      "itemCount": 9,
+      "fetchedAt": "2026-12-02T06:00:01+09:00",
+      "itemCount": 8,
       "error": null
     }
   ],
@@ -11044,104 +11044,6 @@
       ]
     },
     {
-      "id": "gov24:402000000146",
-      "source": "gov24",
-      "category": "benefit",
-      "title": "청년 학자금대출 장기연체자 학자금상환 지원",
-      "org": "경기도 군포시",
-      "kind": "현금",
-      "region": {
-        "sido": "경기도",
-        "sigungu": "군포시",
-        "scope": "local"
-      },
-      "postedDate": "2025-12-23",
-      "apply": {
-        "status": "unknown",
-        "startDate": null,
-        "startTime": null,
-        "endDate": null,
-        "endTime": null,
-        "raw": "2026년 상반기 예정"
-      },
-      "announce": null,
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": 19,
-        "ageMax": 39,
-        "ageKnown": true,
-        "note": "나이 외 자격은 원문에서 확인"
-      },
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170518&bnefType=all&svcId=402000000146",
-      "applyUrl": null,
-      "summary": "학자금대출 조기상환을 위한 납입금 일부를 지원합니다.",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "지원 내용",
-          "value": "❍ 사 업 명: 청년 학자금대출 장기연체자 지원사업\n❍ 사업기간: 2026년 상반기 예정\n❍ 추진방법: 공개모집\n❍ 사업내용 : 장기연체자 신용회복 지원, 장기연체자 학자금 상환 지원\n□ 장기연체자 학자금상환 지원\n- 지원액: 채무액 범위 내 최대 100만원\n- 주요내용: 부실채무를 꾸준히 변제한 청년의 경제적 재기를 위한 학자금 조기 상환 지원\n- 추진방법: 시에서 학자금 대출 원리금 일부를 지원\n※ 한국장학재단에 소요금액 교부[개인계좌로 지급되지 않음]\n- 예산액: 15,000천원(이차보전금)"
-        },
-        {
-          "label": "신청 방법",
-          "value": "기타 온라인신청"
-        },
-        {
-          "label": "문의",
-          "value": "군포시청 아동청소년과 청년팀/031-390-0567"
-        }
-      ]
-    },
-    {
-      "id": "gov24:402000000147",
-      "source": "gov24",
-      "category": "benefit",
-      "title": "청년 학자금대출 장기연체자 신용회복 지원",
-      "org": "경기도 군포시",
-      "kind": "현금",
-      "region": {
-        "sido": "경기도",
-        "sigungu": "군포시",
-        "scope": "local"
-      },
-      "postedDate": "2025-12-23",
-      "apply": {
-        "status": "unknown",
-        "startDate": null,
-        "startTime": null,
-        "endDate": null,
-        "endTime": null,
-        "raw": "2026년 상반기 예정"
-      },
-      "announce": null,
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": 19,
-        "ageMax": 39,
-        "ageKnown": true,
-        "note": "나이 외 자격은 원문에서 확인"
-      },
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170519&bnefType=all&svcId=402000000147",
-      "applyUrl": null,
-      "summary": "청년 학자금대출 장기연체자 신용회복을 지원합니다.",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "지원 내용",
-          "value": "❍ 사 업 명: 청년 학자금대출 장기연체자 지원사업\n❍ 사업기간: 2026년 상반기 예정\n❍ 추진방법: 공개모집\n❍ 사업내용 : 장기연체자 신용회복 지원, 장기연체자 학자금 상환 지원\n□ 장기연체자 신용회복 지원\n- 지원액: 채무액 범위 내 최대 100만원\n- 주요내용: 신용도판단정보를 해제하기 위한 분활상환약정 체결 시 필요한 초입금 및 원리금 지원으로 신용회복 기회 제공\n- 추진방법: 시에서 원리금 일부 지원, 한국장학재단은 신용도판단정보 등록 해제 및 대상자와 분할상환약정(지연배상금 전액 감면) 체결\n※ 한국장학재단에 소요금액 교부[개인계좌로 지급되지 않음]\n- 예산액: 15,000천원(이차보전금)"
-        },
-        {
-          "label": "신청 방법",
-          "value": "기타 온라인신청"
-        },
-        {
-          "label": "문의",
-          "value": "군포시청 아동청소년과 청년팀/031-390-0567"
-        }
-      ]
-    },
-    {
       "id": "gov24:403000000122",
       "source": "gov24",
       "category": "benefit",
@@ -13984,55 +13886,6 @@
       ]
     },
     {
-      "id": "gov24:439000000882",
-      "source": "gov24",
-      "category": "benefit",
-      "title": "미취업 청년 어학·자격증 취득 지원",
-      "org": "충청북도 충주시",
-      "kind": "현금",
-      "region": {
-        "sido": "충청북도",
-        "sigungu": "충주시",
-        "scope": "local"
-      },
-      "postedDate": "2025-12-23",
-      "apply": {
-        "status": "date",
-        "startDate": "2026-01-01",
-        "startTime": null,
-        "endDate": "2026-11-30",
-        "endTime": null,
-        "raw": "2026.01.01~2026.11.30"
-      },
-      "announce": null,
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": 19,
-        "ageMax": 39,
-        "ageKnown": true,
-        "note": "나이 외 자격은 원문에서 확인"
-      },
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170430&bnefType=all&svcId=439000000882",
-      "applyUrl": null,
-      "summary": "충주시 거주 19~39세 미취업 청년 어학·자격증 취득 지원",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "지원 내용",
-          "value": "○ 충주시 거주 19~39세 미취업 청년들의 어학·자격증 취득을 위한 수강료 1인 연 최대 30만원 지원\n※ 지원분야 : 어학·자격시험 907종(자세한 사항은 충주시청 홈페이지 내 공고문 참고)"
-        },
-        {
-          "label": "신청 방법",
-          "value": "정부24온라인신청||방문신청"
-        },
-        {
-          "label": "문의",
-          "value": "충주시 기획예산과/043-850-5262"
-        }
-      ]
-    },
-    {
       "id": "gov24:439000000883",
       "source": "gov24",
       "category": "benefit",
@@ -15200,7 +15053,7 @@
         },
         {
           "label": "신청 방법",
-          "value": "방문신청"
+          "value": "기타 온라인신청||방문신청"
         },
         {
           "label": "문의",
@@ -24367,7 +24220,7 @@
         },
         {
           "label": "신청 방법",
-          "value": "방문신청"
+          "value": "정부24온라인신청||방문신청"
         },
         {
           "label": "문의",
@@ -24416,7 +24269,7 @@
         },
         {
           "label": "신청 방법",
-          "value": "방문신청"
+          "value": "정부24온라인신청||방문신청"
         },
         {
           "label": "문의",
@@ -42884,59 +42737,6 @@
       "changed": null,
       "noticeUrl": null,
       "facts": [
-        {
-          "label": "문의",
-          "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-        }
-      ]
-    },
-    {
-      "id": "myhome:21598",
-      "source": "myhome",
-      "category": "housing",
-      "title": "서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
-      "org": "LH",
-      "kind": "행복주택",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": null,
-        "scope": "local"
-      },
-      "postedDate": "2026-11-19",
-      "apply": {
-        "status": "unknown",
-        "startDate": null,
-        "startTime": null,
-        "endDate": null,
-        "endTime": null,
-        "raw": "접수 11/30~12/1. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요."
-      },
-      "announce": {
-        "date": "2027-03-26",
-        "time": null,
-        "raw": "20270326"
-      },
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21598&houseSn=4",
-      "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021131&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-      "summary": "행복주택 390호",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "보증금",
-          "value": "49,300,000원부터"
-        },
-        {
-          "label": "월 임대료",
-          "value": "172,550원부터"
-        },
         {
           "label": "문의",
           "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
