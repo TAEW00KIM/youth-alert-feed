@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T21:00:04+09:00",
+  "generatedAt": "2026-12-03T06:00:03+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-02T21:00:04+09:00",
+      "fetchedAt": "2026-12-03T06:00:03+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,15 +14,15 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-02T21:00:04+09:00",
-      "itemCount": 840,
+      "fetchedAt": "2026-12-03T06:00:03+09:00",
+      "itemCount": 841,
       "error": null
     },
     {
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-02T21:00:04+09:00",
+      "fetchedAt": "2026-12-03T06:00:03+09:00",
       "itemCount": 8,
       "error": null
     }
@@ -15347,7 +15347,7 @@
         },
         {
           "label": "신청 방법",
-          "value": "직접입력"
+          "value": "기타 온라인신청||직접입력"
         },
         {
           "label": "문의",
@@ -19793,11 +19793,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127210&bnefType=all&svcId=490000000280",
       "applyUrl": null,
       "summary": "18세 ~ 49세인 무주택이며 취.창업 준비 청년에게 월세 1만원인 청년하우스 공급",
-      "changed": {
-        "field": "apply.end",
-        "previous": "2025-12-05",
-        "detectedAt": "2026-11-26T06:00:02+09:00"
-      },
+      "changed": null,
       "noticeUrl": null,
       "facts": [
         {
@@ -30991,6 +30987,55 @@
         {
           "label": "문의",
           "value": "충청남도 미래농업과/041-635-2522"
+        }
+      ]
+    },
+    {
+      "id": "gov24:644000000853",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "2026년 상반기 충청남도 청년 주택임차보증금 이자 지원(2025년 선정자 대상)",
+      "org": "충청남도",
+      "kind": "현금",
+      "region": {
+        "sido": "충청남도",
+        "sigungu": null,
+        "scope": "local"
+      },
+      "postedDate": "2025-09-22",
+      "apply": {
+        "status": "date",
+        "startDate": "2026-06-04",
+        "startTime": null,
+        "endDate": "2026-06-12",
+        "endTime": null,
+        "raw": "2026.06.04~2026.06.12"
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 18,
+        "ageMax": 40,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159119&bnefType=all&svcId=644000000853",
+      "applyUrl": null,
+      "summary": "충청남도 청년 주택임차보증금 이자 지원",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "충청남도 청년 주택임차보증금 이자 지원사업 2025년 선정자를 대상으로 2026년 상반기분 이자 지원"
+        },
+        {
+          "label": "신청 방법",
+          "value": "직접입력"
+        },
+        {
+          "label": "문의",
+          "value": "충청남도 청년정책관실/041-635-3987||충청남도 청년정책관실/041-635-2064"
         }
       ]
     },
