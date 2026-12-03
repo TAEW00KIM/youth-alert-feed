@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:00:01+09:00",
+  "generatedAt": "2026-12-03T16:00:01+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-03T11:00:01+09:00",
+      "fetchedAt": "2026-12-03T16:00:01+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,7 +14,7 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-03T11:00:01+09:00",
+      "fetchedAt": "2026-12-03T16:00:01+09:00",
       "itemCount": 841,
       "error": null
     },
@@ -22,12 +22,412 @@
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-03T11:00:01+09:00",
+      "fetchedAt": "2026-12-03T16:00:01+09:00",
       "itemCount": 8,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "soco:6929",
+      "source": "soco",
+      "category": "housing",
+      "title": "미아사거리역 미아 헤리츠타워 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "성북구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2026-12-07",
+        "startTime": "09:00",
+        "endDate": "2026-12-09",
+        "endTime": "17:00",
+        "raw": "‘26. 12. 07. (월) 09:00 ~ 12. 09. (수) 17:00"
+      },
+      "announce": {
+        "date": "2026-12-10",
+        "time": "17:00",
+        "raw": "‘26. 12. 10. (목) 17:00"
+      },
+      "documentsRaw": "추후 개별 연락",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6929&menuNo=400008",
+      "applyUrl": "https://naver.me/FWTZtUJF",
+      "summary": "총 254세대 중 금회 추가모집 공공지원민간임대 예비자 모집",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=82d306bf6dc44c5dbc3582c64b28370c&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6928",
+      "source": "soco",
+      "category": "housing",
+      "title": "왕십리역 라봄성동 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "성동구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2026-12-04",
+        "startTime": "10:00",
+        "endDate": "2026-12-07",
+        "endTime": "10:00",
+        "raw": "‘26. 12. 04.(금) 10:00 ~ 12. 07. (월) 10:00"
+      },
+      "announce": {
+        "date": "2026-12-09",
+        "time": "13:00",
+        "raw": "‘26. 12. 09. (수) 13:00"
+      },
+      "documentsRaw": "개별 안내",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6928&menuNo=400008",
+      "applyUrl": "https://naver.me/IFEx4dc7",
+      "summary": "총 346세대 중 금회 추가모집 공공지원민간임대 예비자 모집",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=afc0bb01425f42d593ed184be4454e30&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6927",
+      "source": "soco",
+      "category": "housing",
+      "title": "공덕역 e·seo(이서) 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "마포구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2026-12-07",
+        "startTime": "00:00",
+        "endDate": "2026-12-09",
+        "endTime": "23:00",
+        "raw": "‘26. 12. 07. (월) 00:00 ~ 12. 09. (수) 23:00"
+      },
+      "announce": {
+        "date": "2026-12-10",
+        "time": "17:00",
+        "raw": "‘26. 12. 10. (목) 17:00"
+      },
+      "documentsRaw": "추후 개별 연락",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6927&menuNo=400008",
+      "applyUrl": "https://naver.me/xF4dALkS",
+      "summary": "총 299세대 중 금회 추가모집 공공지원민간임대 16세대 (일반공급 16세대)",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=6f0972c16d054632957fbde4d5b3d7b4&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6926",
+      "source": "soco",
+      "category": "housing",
+      "title": "종암경찰서역(예정) 라온프라이빗 종암 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "성북구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2026-12-07",
+        "startTime": "10:00",
+        "endDate": "2026-12-07",
+        "endTime": "16:00",
+        "raw": "‘26. 12. 07. (월) 10:00 ~ 16:00"
+      },
+      "announce": {
+        "date": "2026-12-08",
+        "time": "16:00",
+        "raw": "‘26. 12. 08. (화) 16:00"
+      },
+      "documentsRaw": "‘26. 12. 09 (수) ~ 12. 11. (금)",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6926&menuNo=400008",
+      "applyUrl": "https://라온프라이빗종암.com",
+      "summary": "총 290세대 중 금회 추가모집 공공지원민간임대 1세대 (일반공급 1세대)",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=b0c649d7faea44e999472138e4898136&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6925",
+      "source": "soco",
+      "category": "housing",
+      "title": "양재역 도곡 더써밋타워 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "강남구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2026-12-07",
+        "startTime": "10:00",
+        "endDate": "2026-12-07",
+        "endTime": "18:00",
+        "raw": "‘26. 12. 07. (월) 10:00 ~ 18:00"
+      },
+      "announce": {
+        "date": "2026-12-08",
+        "time": "14:00",
+        "raw": "‘26. 12. 08. (화) 14:00"
+      },
+      "documentsRaw": "‘26. 12. 09. (수)",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6925&menuNo=400008",
+      "applyUrl": "https://www.dg-summit.co.kr/",
+      "summary": "총 209세대 중 금회 추가모집 공공지원민간임대 1세대 (일반공급 1세대)",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=c91e0881a87d49a1baf17e27e7adc642&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6924",
+      "source": "soco",
+      "category": "housing",
+      "title": "건대입구역 더포디엄830 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "광진구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2026-12-07",
+        "startTime": "00:00",
+        "endDate": "2026-12-08",
+        "endTime": "23:00",
+        "raw": "‘26. 12. 07. (월) ~ 12. 08. (화) 00:00 ~ 23:00"
+      },
+      "announce": {
+        "date": "2026-12-09",
+        "time": "17:00",
+        "raw": "‘26. 12. 09. (수) 17:00 예정"
+      },
+      "documentsRaw": "‘26. 12. 10. (목) ~ 12. 11. (금)",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6924&menuNo=400008",
+      "applyUrl": "https://naver.me/xCjHihhk",
+      "summary": "총480세대 중 금회 추가모집 공공지원민간임대 5세대 (일반공급 5세대)",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=4214e57db01f4b8b997964e86cc51a06&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6923",
+      "source": "soco",
+      "category": "housing",
+      "title": "신독산역 센트레빌 웨스트온 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "금천구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2026-12-05",
+        "startTime": "09:00",
+        "endDate": "2026-12-10",
+        "endTime": "23:00",
+        "raw": "‘26. 12. 05. (토) 09:00 ~ 12. 10. (목) 23:00"
+      },
+      "announce": {
+        "date": "2026-12-11",
+        "time": "16:00",
+        "raw": "‘26. 12. 11. (금) 16:00"
+      },
+      "documentsRaw": "‘26. 12. 12. (토) ~ 12. 17. (목)",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6923&menuNo=400008",
+      "applyUrl": "https://www.cvweston.com/",
+      "summary": "총 589세대 중 공공지원민간임대 438세대 중 39세대 (특별공급 10세대, 일반공급 29세대) 및 예비자 모집",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=7a255bc9807b46cc89c957bdd0a161b4&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6922",
+      "source": "soco",
+      "category": "housing",
+      "title": "숭곡초교역(예정) 성북펠릭스 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "성북구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2026-12-07",
+        "startTime": "00:00",
+        "endDate": "2026-12-08",
+        "endTime": "23:00",
+        "raw": "‘26. 12. 07. (월) 00:00 ~ 12. 08. (화) 23:00"
+      },
+      "announce": {
+        "date": "2026-12-09",
+        "time": "17:00",
+        "raw": "‘26. 12. 09. (수) 17:00"
+      },
+      "documentsRaw": "‘26. 12. 10. (목) ~ 12. 11. (금)",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6922&menuNo=400008",
+      "applyUrl": "https://naver.me/x9VbLhfT",
+      "summary": "총 299세대 중 금회 추가모집 공공지원민간임대 2세대 (일반공급 2세대)",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=458404ac68ba484cba2a76fa474779a0&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6921",
+      "source": "soco",
+      "category": "housing",
+      "title": "고려대역 리스트안암 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "동대문구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2026-12-07",
+        "startTime": "09:00",
+        "endDate": "2026-12-09",
+        "endTime": "23:00",
+        "raw": "‘26. 12. 07. (월) 09:00 ~ 12. 09. (수) 23:00"
+      },
+      "announce": {
+        "date": "2026-12-10",
+        "time": "17:00",
+        "raw": "‘26. 12. 10. (목) 17:00"
+      },
+      "documentsRaw": "추후 개별 연락",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6921&menuNo=400008",
+      "applyUrl": "https://naver.me/GtYK1AOl",
+      "summary": "총 299세대 중 금회 추가공급 공공지원민간임대 예비자 모집",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=d19bd4adb8cf440080197abe9c311749&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6920",
+      "source": "soco",
+      "category": "housing",
+      "title": "신대방삼거리역 골드타워 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "동작구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2026-12-07",
+        "startTime": "00:00",
+        "endDate": "2026-12-07",
+        "endTime": "23:00",
+        "raw": "‘26. 12. 07. (월) 00:00 ~ 23:00"
+      },
+      "announce": {
+        "date": "2026-12-09",
+        "time": "17:00",
+        "raw": "‘26. 12. 09. (수) 17:00"
+      },
+      "documentsRaw": "‘26. 12. 16. (수) 18:00",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6920&menuNo=400008",
+      "applyUrl": "https://naver.me/xM53fBr2",
+      "summary": "총 330세대 중 금회 추가모집 공공지원민간임대 1세대(일반공급 1세대)",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=60534e6d863b4a53b6b7a7dcf88e9ca7&fileSn=1",
+      "facts": null
+    },
     {
       "id": "soco:6917",
       "source": "soco",
@@ -826,406 +1226,6 @@
       "summary": "총 346세대 중 금회 추가모집 공공지원민간임대 예비자 모집",
       "changed": null,
       "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=1d7141a051cf403399bc1c32ee8cab63&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6796",
-      "source": "soco",
-      "category": "housing",
-      "title": "장한평역 유니트125(UNIT125) 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "동대문구",
-        "scope": "local"
-      },
-      "postedDate": "2026-11-19",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-11-23",
-        "startTime": "09:00",
-        "endDate": "2026-11-24",
-        "endTime": "24:00",
-        "raw": "‘26. 11. 23. (월) 09:00 ~ 11. 24. (화) 24:00"
-      },
-      "announce": {
-        "date": "2026-11-25",
-        "time": "12:00",
-        "raw": "‘26. 11. 25. (수) 12:00"
-      },
-      "documentsRaw": "‘26. 11. 25. (수) 12:00 ~ 11. 26. (목) 18:00",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6796&menuNo=400008",
-      "applyUrl": "https://unit125.shineui.kr/",
-      "summary": "총 125세대 중 금회 추가모집 공공지원민간임대 1세대 (특별공급 1세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=9dd8bdf957ad449ebca896952bd0281e&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6732",
-      "source": "soco",
-      "category": "housing",
-      "title": "공덕역 e·seo(이서) 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "마포구",
-        "scope": "local"
-      },
-      "postedDate": "2026-11-12",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-11-16",
-        "startTime": "00:00",
-        "endDate": "2026-11-18",
-        "endTime": "23:00",
-        "raw": "‘26. 11. 16. (월) 00:00 ~ 11. 18. (수) 23:00"
-      },
-      "announce": {
-        "date": "2026-11-19",
-        "time": "17:00",
-        "raw": "‘26. 11. 19. (목) 17:00"
-      },
-      "documentsRaw": "추후 개별 연락",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6732&menuNo=400008",
-      "applyUrl": "https://naver.me/xaTW0DY9",
-      "summary": "총 299세대 중 금회 추가모집 공공지원민간임대 30세대 (일반공급 30세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=55b21d2979264373a7208e404289d521&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6731",
-      "source": "soco",
-      "category": "housing",
-      "title": "상봉역 상봉생활 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "중랑구",
-        "scope": "local"
-      },
-      "postedDate": "2026-11-12",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-11-16",
-        "startTime": "09:00",
-        "endDate": "2026-11-17",
-        "endTime": "18:00",
-        "raw": "‘26. 11. 16. (월) 09:00 ~ 11. 17. (화) 18:00"
-      },
-      "announce": {
-        "date": "2026-11-18",
-        "time": "16:00",
-        "raw": "‘26. 11. 18. (수) 16:00"
-      },
-      "documentsRaw": "‘26. 11. 18. (수) ~ 11. 24. (화)",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6731&menuNo=400008",
-      "applyUrl": "https://naver.me/GahaQFa5",
-      "summary": "총 299세대 중 금회 추가모집 공공지원민간임대 11세대 (특별공급 6세대, 일반공급 5세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=2d8a22718a544172a52bbe1ce0ab304d&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6730",
-      "source": "soco",
-      "category": "housing",
-      "title": "동묘앞역 청계로벤하임 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "종로구",
-        "scope": "local"
-      },
-      "postedDate": "2026-11-12",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-11-16",
-        "startTime": "00:00",
-        "endDate": "2026-11-16",
-        "endTime": "23:00",
-        "raw": "‘26. 11. 16. (월) 00:00 ~ 23:00"
-      },
-      "announce": {
-        "date": "2026-11-17",
-        "time": "17:00",
-        "raw": "‘26. 11. 17. (화) 17:00"
-      },
-      "documentsRaw": "‘26. 11. 18. (수)",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6730&menuNo=400008",
-      "applyUrl": "https://naver.me/GHLTv9Ub",
-      "summary": "총 139세대 중 금회 추가모집 공공지원민간임대 1세대 (일반공급 1세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=4857f8f12f3b49ba950e2f02111f972f&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6729",
-      "source": "soco",
-      "category": "housing",
-      "title": "상봉역 세이지움 상봉 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "중랑구",
-        "scope": "local"
-      },
-      "postedDate": "2026-11-12",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-11-16",
-        "startTime": "00:00",
-        "endDate": "2026-11-16",
-        "endTime": "23:00",
-        "raw": "‘26. 11. 16. (월) 00:00 ~ 23:00"
-      },
-      "announce": {
-        "date": "2026-11-23",
-        "time": "17:00",
-        "raw": "‘26. 11. 23. (화) 17:00"
-      },
-      "documentsRaw": "추후 개별 연락",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6729&menuNo=400008",
-      "applyUrl": "https://naver.me/GGGf29b5",
-      "summary": "총 782세대 중 금회 추가모집 공공지원민간임대 예비자 모집",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=75607fc23b864504871d4724c78fd2db&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6728",
-      "source": "soco",
-      "category": "housing",
-      "title": "숭곡초교역(예정) 성북펠릭스 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "성북구",
-        "scope": "local"
-      },
-      "postedDate": "2026-11-12",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-11-16",
-        "startTime": "00:00",
-        "endDate": "2026-11-17",
-        "endTime": "23:00",
-        "raw": "‘26. 11. 16. (월) 00:00 ~ 11. 17. (화) 23:00"
-      },
-      "announce": {
-        "date": "2026-11-18",
-        "time": "17:00",
-        "raw": "‘26. 11. 18. (수) 17:00"
-      },
-      "documentsRaw": "‘26. 11. 19. (목) ~ 11. 20. (금)",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6728&menuNo=400008",
-      "applyUrl": "https://naver.me/Gy32Anmw",
-      "summary": "총 299세대 중 금회 추가모집 공공지원민간임대 1세대 (일반공급 1세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=fb5016e73e314ebe94d8c6049fb40adf&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6727",
-      "source": "soco",
-      "category": "housing",
-      "title": "화곡역 보눔하우스 화곡 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "강서구",
-        "scope": "local"
-      },
-      "postedDate": "2026-11-12",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-11-18",
-        "startTime": "00:00",
-        "endDate": "2026-11-19",
-        "endTime": "18:00",
-        "raw": "‘26. 11. 18. (수) ~ 11. 19. (목) 00:00 ~ 18:00"
-      },
-      "announce": {
-        "date": "2026-11-20",
-        "time": "18:00",
-        "raw": "‘26. 11. 20. (금) 18:00"
-      },
-      "documentsRaw": "추후 개별 연락",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6727&menuNo=400008",
-      "applyUrl": "https://bonumhaus2030-mo9.imweb.me",
-      "summary": "총 57세대 중 금회 추가공급 공공지원민간임대 5세대 (일반공급 5세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=44d9f9f27efc49ac8c4b7425e5428242&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6726",
-      "source": "soco",
-      "category": "housing",
-      "title": "종암경찰서역(예정) 라온프라이빗 종암 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "성북구",
-        "scope": "local"
-      },
-      "postedDate": "2026-11-12",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-11-16",
-        "startTime": "10:00",
-        "endDate": "2026-11-16",
-        "endTime": "16:00",
-        "raw": "‘26. 11. 16. (월) 10:00 ~ 16:00"
-      },
-      "announce": {
-        "date": "2026-11-17",
-        "time": "16:00",
-        "raw": "‘26. 11. 17. (화) 16:00"
-      },
-      "documentsRaw": "‘26. 11. 18 (수) ~ 11. 20. (금)",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6726&menuNo=400008",
-      "applyUrl": "https://라온프라이빗종암.com",
-      "summary": "총 290세대 중 금회 추가모집 공공지원민간임대 1세대 (일반공급 1세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=2b79c25f6b25440b8c49a0a8003260cf&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6725",
-      "source": "soco",
-      "category": "housing",
-      "title": "서울대입구역 BX201 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "관악구",
-        "scope": "local"
-      },
-      "postedDate": "2026-11-12",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-11-16",
-        "startTime": "10:00",
-        "endDate": "2026-11-16",
-        "endTime": "16:00",
-        "raw": "‘26. 11. 16. (월) 10:00 ~ 16:00"
-      },
-      "announce": {
-        "date": "2026-11-17",
-        "time": "16:00",
-        "raw": "‘26. 11. 17. (화) 16:00"
-      },
-      "documentsRaw": "~ ‘26. 11. 19. (목)",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6725&menuNo=400008",
-      "applyUrl": "https://www.bx201.co.kr",
-      "summary": "총 201세대 중 금회 추가모집 공공지원민간임대 1세대 (일반공급 1세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=498acfb4d5e44b0db7949d77ad20236b&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6724",
-      "source": "soco",
-      "category": "housing",
-      "title": "화랑대역 에이트플레이스 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "중랑구",
-        "scope": "local"
-      },
-      "postedDate": "2026-11-05",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-11-06",
-        "startTime": "09:00",
-        "endDate": "2026-11-10",
-        "endTime": "23:00",
-        "raw": "‘26. 11. 06. (금) 09:00 ~ 11. 10. (화) 23:00"
-      },
-      "announce": {
-        "date": "2026-11-11",
-        "time": "17:00",
-        "raw": "‘26. 11. 11. (수) 17:00"
-      },
-      "documentsRaw": "추후 개별 연락",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6724&menuNo=400008",
-      "applyUrl": "https://naver.me/GxrGgaWC",
-      "summary": "총 724세대 중 금회 추가모집 공공지원민간임대 예비자 모집",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=3be676ba9c474ab7a6c7d3944494d673&fileSn=1",
       "facts": null
     },
     {
