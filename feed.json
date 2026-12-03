@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T21:00:03+09:00",
+  "generatedAt": "2026-12-04T06:00:04+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-03T21:00:03+09:00",
+      "fetchedAt": "2026-12-04T06:00:04+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,15 +14,15 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-03T21:00:03+09:00",
-      "itemCount": 841,
+      "fetchedAt": "2026-12-04T06:00:04+09:00",
+      "itemCount": 843,
       "error": null
     },
     {
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-03T21:00:03+09:00",
+      "fetchedAt": "2026-12-04T06:00:04+09:00",
       "itemCount": 8,
       "error": null
     }
@@ -11677,6 +11677,55 @@
         {
           "label": "문의",
           "value": "청년청소년과 청년지원팀/031-940-8661"
+        }
+      ]
+    },
+    {
+      "id": "gov24:406000000515",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "파주시 청년월세 지원",
+      "org": "경기도 파주시",
+      "kind": "현금",
+      "region": {
+        "sido": "경기도",
+        "sigungu": "파주시",
+        "scope": "local"
+      },
+      "postedDate": "2025-11-20",
+      "apply": {
+        "status": "unknown",
+        "startDate": null,
+        "startTime": null,
+        "endDate": null,
+        "endTime": null,
+        "raw": "상·하반기 모집 (모집기간 별도 공고)"
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 19,
+        "ageMax": 39,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167318&bnefType=all&svcId=406000000515",
+      "applyUrl": null,
+      "summary": "파주시 거주 무주택 청년가구 월세 월 10만원 지원(가구당 최대 120만원/ 생애1회)",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "- 대상 : 19~39세 이하 부모와 별도 거주하는 무주택 청년가구\n(소득기준) 기준중위소득 120% 이하\n(재산기준) 임차보증금 1억원 이하, 월세 50만원 이하\n- 지원내용 : 월 10만원(가구당 최대 120만원/ 생애1회)"
+        },
+        {
+          "label": "신청 방법",
+          "value": "기타 온라인신청"
+        },
+        {
+          "label": "문의",
+          "value": "청년청소년과/031-940-8662"
         }
       ]
     },
@@ -24853,7 +24902,7 @@
         },
         {
           "label": "신청 방법",
-          "value": "기타 온라인신청"
+          "value": "정부24온라인신청||기타 온라인신청"
         },
         {
           "label": "문의",
@@ -29566,6 +29615,55 @@
       ]
     },
     {
+      "id": "gov24:641000000668",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "경기청년 사다리프로그램(해외연수 지원)",
+      "org": "경기도",
+      "kind": "기타(교육)",
+      "region": {
+        "sido": "경기도",
+        "sigungu": null,
+        "scope": "local"
+      },
+      "postedDate": "2024-12-20",
+      "apply": {
+        "status": "unknown",
+        "startDate": null,
+        "startTime": null,
+        "endDate": null,
+        "endTime": null,
+        "raw": "2026. 3월"
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 19,
+        "ageMax": 39,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128516&bnefType=all&svcId=641000000668",
+      "applyUrl": null,
+      "summary": "해외대학 연수 지원",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "○ 경기청년 사다리프로그램\n- 해외대학 연수를 위한 사전교육, 해외대학 연수, 사후관리 등 프로그램 운영비용\n- 항공료, 연수비, 숙박비, 식비 지원"
+        },
+        {
+          "label": "신청 방법",
+          "value": "기타 온라인신청"
+        },
+        {
+          "label": "문의",
+          "value": "청년기회과/031-8008-3438||청년기회과/031-8008-3446"
+        }
+      ]
+    },
+    {
       "id": "gov24:641000000669",
       "source": "gov24",
       "category": "benefit",
@@ -31325,7 +31423,7 @@
         },
         {
           "label": "신청 방법",
-          "value": "정부24온라인신청||직접입력"
+          "value": "직접입력"
         },
         {
           "label": "문의",
