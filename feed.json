@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:00:02+09:00",
+  "generatedAt": "2026-12-05T06:00:04+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-04T21:00:02+09:00",
+      "fetchedAt": "2026-12-05T06:00:04+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,16 +14,16 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-04T21:00:02+09:00",
-      "itemCount": 843,
+      "fetchedAt": "2026-12-05T06:00:04+09:00",
+      "itemCount": 842,
       "error": null
     },
     {
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-04T21:00:02+09:00",
-      "itemCount": 12,
+      "fetchedAt": "2026-12-05T06:00:04+09:00",
+      "itemCount": 11,
       "error": null
     }
   ],
@@ -5013,55 +5013,6 @@
         {
           "label": "문의",
           "value": "가족정책과/02-3425-5786"
-        }
-      ]
-    },
-    {
-      "id": "gov24:325000000103",
-      "source": "gov24",
-      "category": "benefit",
-      "title": "부산 중구 교복구입비 지원",
-      "org": "부산광역시 중구",
-      "kind": "현금",
-      "region": {
-        "sido": "부산광역시",
-        "sigungu": "중구",
-        "scope": "local"
-      },
-      "postedDate": "2021-09-23",
-      "apply": {
-        "status": "date",
-        "startDate": "2026-03-03",
-        "startTime": null,
-        "endDate": "2026-11-30",
-        "endTime": null,
-        "raw": "2026.3.3.~11.30."
-      },
-      "announce": null,
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": 16,
-        "ageMax": 19,
-        "ageKnown": true,
-        "note": "나이 외 자격은 원문에서 확인"
-      },
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001748&bnefType=all&svcId=325000000103",
-      "applyUrl": null,
-      "summary": "고등학교 신입생 등에게 교복구입비 지원",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "지원 내용",
-          "value": "* 대상자 1인당 1회, 30만원 지급\n- 신청인(부모 및 보호자) 통장사본 제출 필요\n○ 고등학교 신입생 교복구입비 지원\n○ 부산 시외 소재 중학교 신입생 및 교복을 구입한 대안교육기관 신입생 교복구입비 지원"
-        },
-        {
-          "label": "신청 방법",
-          "value": "정부24온라인신청||방문신청"
-        },
-        {
-          "label": "문의",
-          "value": "중구청 홍보교육과/051-600-4164"
         }
       ]
     },
@@ -43060,59 +43011,6 @@
       "changed": null,
       "noticeUrl": null,
       "facts": [
-        {
-          "label": "문의",
-          "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-        }
-      ]
-    },
-    {
-      "id": "myhome:21586",
-      "source": "myhome",
-      "category": "housing",
-      "title": "2026년 서울특별시 영구임대주택 예비입주자 모집",
-      "org": "LH",
-      "kind": "영구임대",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": null,
-        "scope": "local"
-      },
-      "postedDate": "2026-11-19",
-      "apply": {
-        "status": "unknown",
-        "startDate": null,
-        "startTime": null,
-        "endDate": null,
-        "endTime": null,
-        "raw": "접수 11/30~12/4. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요."
-      },
-      "announce": {
-        "date": "2027-03-25",
-        "time": null,
-        "raw": "20270325"
-      },
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21586&houseSn=1",
-      "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021109&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-      "summary": "영구임대 159호",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "보증금",
-          "value": "2,801,000원부터"
-        },
-        {
-          "label": "월 임대료",
-          "value": "54,920원부터"
-        },
         {
           "label": "문의",
           "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
