@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T11:00:01+09:00",
+  "generatedAt": "2026-12-04T16:00:05+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-04T11:00:01+09:00",
+      "fetchedAt": "2026-12-04T16:00:05+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,7 +14,7 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-04T11:00:01+09:00",
+      "fetchedAt": "2026-12-04T16:00:05+09:00",
       "itemCount": 843,
       "error": null
     },
@@ -22,8 +22,8 @@
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-04T11:00:01+09:00",
-      "itemCount": 8,
+      "fetchedAt": "2026-12-04T16:00:05+09:00",
+      "itemCount": 12,
       "error": null
     }
   ],
@@ -42740,6 +42740,186 @@
         {
           "label": "문의",
           "value": "성평등가족부/02-2100-6313"
+        }
+      ]
+    },
+    {
+      "id": "myhome:21637",
+      "source": "myhome",
+      "category": "housing",
+      "title": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집공고",
+      "org": "LH",
+      "kind": "매입임대",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": null,
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "unknown",
+        "startDate": null,
+        "startTime": null,
+        "endDate": null,
+        "endTime": null,
+        "raw": "접수 12/14~12/16. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요."
+      },
+      "announce": {
+        "date": "2027-04-14",
+        "time": null,
+        "raw": "20270414"
+      },
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21637",
+      "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "summary": "매입임대 193호",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "문의",
+          "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+        }
+      ]
+    },
+    {
+      "id": "myhome:21636",
+      "source": "myhome",
+      "category": "housing",
+      "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
+      "org": "LH",
+      "kind": "매입임대",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": null,
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "unknown",
+        "startDate": null,
+        "startTime": null,
+        "endDate": null,
+        "endTime": null,
+        "raw": "접수 12/14~12/16. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요."
+      },
+      "announce": {
+        "date": "2027-02-26",
+        "time": null,
+        "raw": "20270226"
+      },
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21636",
+      "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "summary": "매입임대 46호",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "문의",
+          "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+        }
+      ]
+    },
+    {
+      "id": "myhome:21635",
+      "source": "myhome",
+      "category": "housing",
+      "title": "[서울지역본부] 26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집공고",
+      "org": "LH",
+      "kind": "매입임대",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": null,
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "unknown",
+        "startDate": null,
+        "startTime": null,
+        "endDate": null,
+        "endTime": null,
+        "raw": "접수 12/14~12/16. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요."
+      },
+      "announce": {
+        "date": "2027-04-14",
+        "time": null,
+        "raw": "20270414"
+      },
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21635",
+      "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "summary": "매입임대 83호",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "문의",
+          "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+        }
+      ]
+    },
+    {
+      "id": "myhome:21634",
+      "source": "myhome",
+      "category": "housing",
+      "title": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
+      "org": "LH",
+      "kind": "매입임대",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": null,
+        "scope": "local"
+      },
+      "postedDate": "2026-12-03",
+      "apply": {
+        "status": "unknown",
+        "startDate": null,
+        "startTime": null,
+        "endDate": null,
+        "endTime": null,
+        "raw": "접수 12/14~12/16. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요."
+      },
+      "announce": {
+        "date": "2027-04-14",
+        "time": null,
+        "raw": "20270414"
+      },
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21634",
+      "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021157&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "summary": "매입임대 153호",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "문의",
+          "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
         }
       ]
     },
