@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T21:00:06+09:00",
+  "generatedAt": "2026-12-10T06:00:05+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-09T21:00:06+09:00",
+      "fetchedAt": "2026-12-10T06:00:05+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,15 +14,15 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-09T21:00:06+09:00",
-      "itemCount": 838,
+      "fetchedAt": "2026-12-10T06:00:05+09:00",
+      "itemCount": 836,
       "error": null
     },
     {
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-09T21:00:06+09:00",
+      "fetchedAt": "2026-12-10T06:00:05+09:00",
       "itemCount": 11,
       "error": null
     }
@@ -5966,7 +5966,7 @@
         "startTime": null,
         "endDate": null,
         "endTime": null,
-        "raw": "2026.4.~ 12. 매월 1~10일 신청 ※ 선착순 접수로 예산 소진 시 조기 마감"
+        "raw": "2026.4.~ 9. 매월 1~10일 신청 ※ 26년 선착순 마감완료"
       },
       "announce": null,
       "documentsRaw": null,
@@ -8790,104 +8790,6 @@
         {
           "label": "문의",
           "value": "여성정책과/031-5191-2498"
-        }
-      ]
-    },
-    {
-      "id": "gov24:374000000594",
-      "source": "gov24",
-      "category": "benefit",
-      "title": "(수원시) 청나래",
-      "org": "경기도 수원시",
-      "kind": "현물",
-      "region": {
-        "sido": "경기도",
-        "sigungu": "수원시",
-        "scope": "local"
-      },
-      "postedDate": "2025-12-18",
-      "apply": {
-        "status": "date",
-        "startDate": "2026-02-02",
-        "startTime": null,
-        "endDate": "2026-12-04",
-        "endTime": null,
-        "raw": "2026. 2. 2. ~ 12. 4. (예산 한도 내)"
-      },
-      "announce": null,
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": 19,
-        "ageMax": 39,
-        "ageKnown": true,
-        "note": "나이 외 자격은 원문에서 확인"
-      },
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170142&bnefType=all&svcId=374000000594",
-      "applyUrl": null,
-      "summary": "취업 면접 예정인 19세 ~ 39세 수원시 청년에게 정장을 무료로 대여해 드립니다.",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "지원 내용",
-          "value": "취업 면접 예정인 19세 ~ 39세 수원시 청년에게 정장을 무료로 대여해 드립니다."
-        },
-        {
-          "label": "신청 방법",
-          "value": "기타 온라인신청"
-        },
-        {
-          "label": "문의",
-          "value": "교육청년청소년과/031-5191-3956"
-        }
-      ]
-    },
-    {
-      "id": "gov24:374000000595",
-      "source": "gov24",
-      "category": "benefit",
-      "title": "(수원시) 어학·자격시험 응시료 지원",
-      "org": "경기도 수원시",
-      "kind": "현금",
-      "region": {
-        "sido": "경기도",
-        "sigungu": "수원시",
-        "scope": "local"
-      },
-      "postedDate": "2025-12-18",
-      "apply": {
-        "status": "date",
-        "startDate": "2026-05-11",
-        "startTime": null,
-        "endDate": "2026-12-04",
-        "endTime": null,
-        "raw": "2026. 5. 11.(월) ~ 12. 4.(금)"
-      },
-      "announce": null,
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": 19,
-        "ageMax": 39,
-        "ageKnown": true,
-        "note": "나이 외 자격은 원문에서 확인"
-      },
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170143&bnefType=all&svcId=374000000595",
-      "applyUrl": null,
-      "summary": "수원시에 거주하는 취업준비 청년 (19세 ~ 39세)에게 어학, 자격시험 응시료 지원",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "지원 내용",
-          "value": "수원시에 거주하는 취업준비 청년 (19세 ~ 39세)에게 어학, 자격시험 응시료 지원"
-        },
-        {
-          "label": "신청 방법",
-          "value": "기타 온라인신청"
-        },
-        {
-          "label": "문의",
-          "value": "교육청년청소년과/031-5191-3956"
         }
       ]
     },
@@ -27120,55 +27022,6 @@
       ]
     },
     {
-      "id": "gov24:627000000136",
-      "source": "gov24",
-      "category": "benefit",
-      "title": "청년희망적금",
-      "org": "대구광역시",
-      "kind": "현금",
-      "region": {
-        "sido": "대구광역시",
-        "sigungu": null,
-        "scope": "local"
-      },
-      "postedDate": "2021-09-23",
-      "apply": {
-        "status": "unknown",
-        "startDate": null,
-        "startTime": null,
-        "endDate": null,
-        "endTime": null,
-        "raw": "연1회, 신청시기는 4월~6월 사이"
-      },
-      "announce": null,
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": 19,
-        "ageMax": 34,
-        "ageKnown": true,
-        "note": "나이 외 자격은 원문에서 확인"
-      },
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003734&bnefType=all&svcId=627000000136",
-      "applyUrl": null,
-      "summary": "지원금 지급조건을 갖춘 청년에게 최대 120만원 지급",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "지원 내용",
-          "value": "청년 근로유지 및 120만원(적금적립 기간내 8개월 이상 근로, 10만원 x 12개월) 저축 시 120만원 현금 지원"
-        },
-        {
-          "label": "신청 방법",
-          "value": "기타 온라인신청"
-        },
-        {
-          "label": "문의",
-          "value": "청년정책과/053-803-2971"
-        }
-      ]
-    },
-    {
       "id": "gov24:627000000719",
       "source": "gov24",
       "category": "benefit",
@@ -31285,6 +31138,55 @@
         {
           "label": "문의",
           "value": "농축산국 농업정책과/041-635-4013"
+        }
+      ]
+    },
+    {
+      "id": "gov24:644000000863",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "2026년 충청남도 청년 주택임차보증금 이자 지원(신규 최종선정자 보완)",
+      "org": "충청남도",
+      "kind": "현금",
+      "region": {
+        "sido": "충청남도",
+        "sigungu": null,
+        "scope": "local"
+      },
+      "postedDate": "2026-10-08",
+      "apply": {
+        "status": "date",
+        "startDate": "2026-10-12",
+        "startTime": null,
+        "endDate": "2026-10-30",
+        "endTime": null,
+        "raw": "2026.10.12~2026.10.30"
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 19,
+        "ageMax": 39,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190022&bnefType=all&svcId=644000000863",
+      "applyUrl": null,
+      "summary": "2026. 1. 이후 본인이 납입한 대출이자의 30% ∼ 50%를 지원",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "○ 2026. 1. 이후 본인이 납입한 대출이자의 30% ∼ 50% 지원\n- 차상위계층·자립준비청년* 및 신혼·육아** 청년은 50% 지원\nㆍ 차상위계층(중위소득 50% 이하), 자립준비청년(보호종료아동)\nㆍ 신혼부부는 혼인신고일로부터 7년 이내, 육아는 민법상 미성년 자녀가 있는 경우\n- 그 외 청년은 30% 지원"
+        },
+        {
+          "label": "신청 방법",
+          "value": "정부24온라인신청||직접입력"
+        },
+        {
+          "label": "문의",
+          "value": "충청남도 청년정책과/041-635-3987||충청남도 청년정책과/041-635-2959||충청남도 청년정책과/041-635-3974"
         }
       ]
     },
