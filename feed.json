@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T21:00:01+09:00",
+  "generatedAt": "2026-12-11T06:00:05+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-10T21:00:01+09:00",
+      "fetchedAt": "2026-12-11T06:00:05+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,7 +14,7 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-10T21:00:01+09:00",
+      "fetchedAt": "2026-12-11T06:00:05+09:00",
       "itemCount": 836,
       "error": null
     },
@@ -22,7 +22,7 @@
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-10T21:00:01+09:00",
+      "fetchedAt": "2026-12-11T06:00:05+09:00",
       "itemCount": 11,
       "error": null
     }
@@ -5992,7 +5992,7 @@
         },
         {
           "label": "문의",
-          "value": "금정구 일자리경제과/051-519-4874"
+          "value": "금정구 일자리정책과/051-519-4875"
         }
       ]
     },
@@ -11431,7 +11431,7 @@
         },
         {
           "label": "신청 방법",
-          "value": "정부24온라인신청||방문신청"
+          "value": "방문신청"
         },
         {
           "label": "문의",
@@ -24621,6 +24621,55 @@
       ]
     },
     {
+      "id": "gov24:569000000346",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "세종시 청년 행정인턴",
+      "org": "세종특별자치시",
+      "kind": "현금",
+      "region": {
+        "sido": "세종특별자치시",
+        "sigungu": null,
+        "scope": "local"
+      },
+      "postedDate": "2021-09-23",
+      "apply": {
+        "status": "date",
+        "startDate": "2026-06-24",
+        "startTime": null,
+        "endDate": "2026-06-26",
+        "endTime": null,
+        "raw": "2026.06.24~2026.06.26"
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 19,
+        "ageMax": 39,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003137&bnefType=all&svcId=569000000346",
+      "applyUrl": null,
+      "summary": "시정에 대한 이해도를 제고하고 행정업무 체험기회 제공을 통해 청년의 취업역량 강화",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "ㅇ 동·하계 청년 행정인턴 선발 및 운영"
+        },
+        {
+          "label": "신청 방법",
+          "value": "정부24온라인신청||기타 온라인신청"
+        },
+        {
+          "label": "문의",
+          "value": "청년정책담당관/044-300-6014"
+        }
+      ]
+    },
+    {
       "id": "gov24:569000000361",
       "source": "gov24",
       "category": "benefit",
@@ -24862,55 +24911,6 @@
         {
           "label": "문의",
           "value": "세종시청 아동청소년과 /044-300-4933||세종시 민원 콜센터/044-120"
-        }
-      ]
-    },
-    {
-      "id": "gov24:569000000402",
-      "source": "gov24",
-      "category": "benefit",
-      "title": "세종형 쉐어하우스 청년임대주택 보급",
-      "org": "세종특별자치시",
-      "kind": "기타",
-      "region": {
-        "sido": "세종특별자치시",
-        "sigungu": null,
-        "scope": "local"
-      },
-      "postedDate": "2025-09-23",
-      "apply": {
-        "status": "unknown",
-        "startDate": null,
-        "startTime": null,
-        "endDate": null,
-        "endTime": null,
-        "raw": "수시(입주 잔여세대 감소 시)"
-      },
-      "announce": null,
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": 18,
-        "ageMax": null,
-        "ageKnown": true,
-        "note": "나이 외 자격은 원문에서 확인"
-      },
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159281&bnefType=all&svcId=569000000402",
-      "applyUrl": null,
-      "summary": "저소득 청년에게 저렴한 임대 주택을 공급하여 청년 주거 복지 향상",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "지원 내용",
-          "value": "○ 입주 순위에 따라 시중 시세의 30∼50% 수준의 임대 조건으로 공급\n- 1순위 : 시중 시세의 30% (임대보증금 100만원), 2순위 : 시중 시세의 40% (임대보증금 150만원), 3순위 : 시중 시세의 50% (임대보증금 300만원)\n○ 세종형 쉐어하우스 한 곳만 선택하여 신청(중복 신청 시 모두 무효)\n○ 가전제품 등 비치(냉장고, 에어컨, 책걸상 등)\n○ 임대기간 : 임대차 계약기간은 2년, 관계 법령에 따른 재계약 요건 충족 시 4회에 한해 재계약이 가능(입주 자격 유지 시 최장 10년 거주)\n- 입주 후 혼인한 경우 재계약 횟수 5회 연장 가능(총 10회, 최장 20년)"
-        },
-        {
-          "label": "신청 방법",
-          "value": "방문신청||직접입력"
-        },
-        {
-          "label": "문의",
-          "value": "주택과 세종형 쉐어하우스 담당자/044-300-5914"
         }
       ]
     },
