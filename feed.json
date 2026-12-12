@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T21:00:02+09:00",
+  "generatedAt": "2026-12-13T06:00:04+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-12T21:00:02+09:00",
+      "fetchedAt": "2026-12-13T06:00:04+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,15 +14,15 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-12T21:00:02+09:00",
-      "itemCount": 833,
+      "fetchedAt": "2026-12-13T06:00:04+09:00",
+      "itemCount": 834,
       "error": null
     },
     {
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-12T21:00:02+09:00",
+      "fetchedAt": "2026-12-13T06:00:04+09:00",
       "itemCount": 11,
       "error": null
     }
@@ -8937,6 +8937,55 @@
         {
           "label": "문의",
           "value": "의정부시 교육청소년과/031-828-2423"
+        }
+      ]
+    },
+    {
+      "id": "gov24:383000000113",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "안양 청년 월세 지원",
+      "org": "경기도 안양시",
+      "kind": "현금",
+      "region": {
+        "sido": "경기도",
+        "sigungu": "안양시",
+        "scope": "local"
+      },
+      "postedDate": "2021-09-23",
+      "apply": {
+        "status": "date",
+        "startDate": "2026-03-16",
+        "startTime": null,
+        "endDate": "2026-03-25",
+        "endTime": null,
+        "raw": "2026.3.16. ~ 3.25."
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 19,
+        "ageMax": 39,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001405&bnefType=all&svcId=383000000113",
+      "applyUrl": null,
+      "summary": "청년에게 월 임차료 지원",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "○ 안양시 거주 무주택 청년가구에게 월 임차료 중 최대 20만원을 최대 12개월 지원"
+        },
+        {
+          "label": "신청 방법",
+          "value": "방문신청"
+        },
+        {
+          "label": "문의",
+          "value": "청년정책관/031-8045-5788"
         }
       ]
     },
