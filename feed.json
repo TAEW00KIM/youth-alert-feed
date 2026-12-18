@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T02:00:04+09:00",
+  "generatedAt": "2026-12-19T05:30:00+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-19T02:00:04+09:00",
+      "fetchedAt": "2026-12-19T05:30:00+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,15 +14,15 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-19T02:00:04+09:00",
-      "itemCount": 833,
+      "fetchedAt": "2026-12-19T05:30:00+09:00",
+      "itemCount": 832,
       "error": null
     },
     {
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-19T02:00:04+09:00",
+      "fetchedAt": "2026-12-19T05:30:00+09:00",
       "itemCount": 6,
       "error": null
     }
@@ -5454,55 +5454,6 @@
         {
           "label": "문의",
           "value": "신성장전략과 인구청년팀/051-419-4615"
-        }
-      ]
-    },
-    {
-      "id": "gov24:329000000109",
-      "source": "gov24",
-      "category": "benefit",
-      "title": "부산진구 교복구입비 지원",
-      "org": "부산광역시 부산진구",
-      "kind": "현금",
-      "region": {
-        "sido": "부산광역시",
-        "sigungu": "부산진구",
-        "scope": "local"
-      },
-      "postedDate": "2021-09-23",
-      "apply": {
-        "status": "date",
-        "startDate": "2026-03-03",
-        "startTime": null,
-        "endDate": "2026-12-04",
-        "endTime": null,
-        "raw": "2026.03.03~2026.12.04"
-      },
-      "announce": null,
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": 16,
-        "ageMax": 19,
-        "ageKnown": true,
-        "note": "나이 외 자격은 원문에서 확인"
-      },
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006524&bnefType=all&svcId=329000000109",
-      "applyUrl": null,
-      "summary": "고등학교 신입생 교복구입비 지원",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "지원 내용",
-          "value": "○ 지원내용 : 2026. 3. 1. 기준 부산진구에 주민등록을 두고, 교복을 입는 고등학교 및 부산시 외 타 시·도 중학교 입학생에 대한 교복구입비 지원\n○ 지원금액 : 1인당 300,000원\n○ 지급시기 : 매월 1일~15일 접수분 → 다음달 15일 한 지급 / 매월 16일~말일 접수분 → 다음달 말일 한 지급\n※ 지급 후 카카오톡(또는 문자) 안내 예정"
-        },
-        {
-          "label": "신청 방법",
-          "value": "정부24온라인신청||방문신청"
-        },
-        {
-          "label": "문의",
-          "value": "평생교육과/051-605-5854"
         }
       ]
     },
