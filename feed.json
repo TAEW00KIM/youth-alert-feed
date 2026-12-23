@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T02:00:02+09:00",
+  "generatedAt": "2026-12-24T05:30:00+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-24T02:00:02+09:00",
+      "fetchedAt": "2026-12-24T05:30:00+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,15 +14,15 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-24T02:00:02+09:00",
-      "itemCount": 832,
+      "fetchedAt": "2026-12-24T05:30:00+09:00",
+      "itemCount": 833,
       "error": null
     },
     {
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-24T02:00:02+09:00",
+      "fetchedAt": "2026-12-24T05:30:00+09:00",
       "itemCount": 6,
       "error": null
     }
@@ -10550,6 +10550,55 @@
         {
           "label": "문의",
           "value": "청년창업팀/031-310-2520"
+        }
+      ]
+    },
+    {
+      "id": "gov24:401000000507",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "시흥시 관내 대학생 지원금",
+      "org": "경기도 시흥시",
+      "kind": "기타",
+      "region": {
+        "sido": "경기도",
+        "sigungu": "시흥시",
+        "scope": "local"
+      },
+      "postedDate": "2025-12-15",
+      "apply": {
+        "status": "date",
+        "startDate": "2026-11-16",
+        "startTime": null,
+        "endDate": "2026-11-27",
+        "endTime": null,
+        "raw": "2026.11.16~2026.11.27"
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 19,
+        "ageMax": 35,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169644&bnefType=all&svcId=401000000507",
+      "applyUrl": null,
+      "summary": "지원요건을 충족한 대학(원)생에게 시흥화폐 시루 20만 원 지급",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "시흥시에 3개월 이상 계속 거주하고, 시흥시 소재 대학(원)에 재학 중이며, 지정된 취·창업 연계 프로그램을 수료한 대학(원)생에게 시흥화폐 시루 20만 원 지급\n※ 최초 1회 지급(중복 지급 불가)\n※ 모바일 시루 지급 원칙. 단, 본인 명의 휴대폰 미소지자 및 2G폰 사용자는 지류화폐 지급\n※ 사용처 : 학원·교육, 도서·문화·공연 등 지정 업종 제한"
+        },
+        {
+          "label": "신청 방법",
+          "value": "신청불필요"
+        },
+        {
+          "label": "문의",
+          "value": "시흥시청 미래전략담당관 대학협력팀/031-310-3098"
         }
       ]
     },
