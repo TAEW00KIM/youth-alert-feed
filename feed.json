@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T05:30:04+09:00",
+  "generatedAt": "2026-12-29T02:00:02+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-28T05:30:04+09:00",
+      "fetchedAt": "2026-12-29T02:00:02+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,7 +14,7 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-28T05:30:04+09:00",
+      "fetchedAt": "2026-12-29T02:00:02+09:00",
       "itemCount": 830,
       "error": null
     },
@@ -22,12 +22,52 @@
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-28T05:30:04+09:00",
+      "fetchedAt": "2026-12-29T02:00:02+09:00",
       "itemCount": 6,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "soco:6946",
+      "source": "soco",
+      "category": "housing",
+      "title": "2026년 3차 청년안심주택 모집",
+      "org": "서울시 청년안심주택(공공임대)",
+      "kind": "공공임대 모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": null,
+        "scope": "local"
+      },
+      "postedDate": "2026-12-28",
+      "apply": {
+        "status": "unknown",
+        "startDate": null,
+        "startTime": null,
+        "endDate": null,
+        "endTime": null,
+        "raw": null
+      },
+      "announce": {
+        "date": "2027-02-04",
+        "time": null,
+        "raw": "2027. 02. 04. (목)"
+      },
+      "documentsRaw": "2027. 02. 10. (수) ~ 2027. 02. 12. (금) - 등기우편으로 접수(일반우편으로는 서류를 접수받지 않으니 유의하시기 바랍니다.)",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6946&menuNo=400008",
+      "applyUrl": null,
+      "summary": "1,609세대(신규공급 1,230세대, 재공급 379세대) - 단지 및 공급호수 등 자세한 사항은 공고문을 확인하여 주시기 바랍니다.",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=198ed4f62a6348fa8f9f8166f2d46700&fileSn=1",
+      "facts": null
+    },
     {
       "id": "soco:6954",
       "source": "soco",
@@ -1186,46 +1226,6 @@
       "summary": "총 209세대 중 금회 추가모집 공공지원민간임대 1세대 (일반공급 1세대)",
       "changed": null,
       "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=c91e0881a87d49a1baf17e27e7adc642&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6924",
-      "source": "soco",
-      "category": "housing",
-      "title": "건대입구역 더포디엄830 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "광진구",
-        "scope": "local"
-      },
-      "postedDate": "2026-12-03",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-12-07",
-        "startTime": "00:00",
-        "endDate": "2026-12-08",
-        "endTime": "23:00",
-        "raw": "‘26. 12. 07. (월) ~ 12. 08. (화) 00:00 ~ 23:00"
-      },
-      "announce": {
-        "date": "2026-12-09",
-        "time": "17:00",
-        "raw": "‘26. 12. 09. (수) 17:00 예정"
-      },
-      "documentsRaw": "‘26. 12. 10. (목) ~ 12. 11. (금)",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6924&menuNo=400008",
-      "applyUrl": "https://naver.me/xCjHihhk",
-      "summary": "총480세대 중 금회 추가모집 공공지원민간임대 5세대 (일반공급 5세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=4214e57db01f4b8b997964e86cc51a06&fileSn=1",
       "facts": null
     },
     {
@@ -44560,8 +44560,120 @@
   ],
   "regional": {
     "status": "ok",
-    "fetchedAt": "2026-12-28T05:30:04+09:00",
+    "fetchedAt": "2026-12-29T02:00:02+09:00",
     "items": [
+      {
+        "id": "myhome:21709",
+        "source": "myhome",
+        "category": "housing",
+        "title": "군포시 영구임대주택 예비입주자 모집공고(2026.12.28.)",
+        "org": "LH",
+        "kind": "영구임대",
+        "region": {
+          "sido": "경기도",
+          "sigungu": "군포시",
+          "scope": "local"
+        },
+        "postedDate": "2026-12-28",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/25~1/29. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-25",
+          "until": "2027-01-29"
+        },
+        "announce": {
+          "date": "2027-06-30",
+          "time": null,
+          "raw": "20270630"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21709&houseSn=2",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021242&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+        "summary": "영구임대 170호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "보증금",
+            "value": "2,801,000원부터"
+          },
+          {
+            "label": "월 임대료",
+            "value": "55,750원부터"
+          },
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
+      {
+        "id": "myhome:21708",
+        "source": "myhome",
+        "category": "housing",
+        "title": "강원인제 통합공공임대주택 입주자 모집",
+        "org": "LH",
+        "kind": "통합공공임대",
+        "region": {
+          "sido": "강원특별자치도",
+          "sigungu": "인제군",
+          "scope": "local"
+        },
+        "postedDate": "2026-12-28",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/18~1/22. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-18",
+          "until": "2027-01-22"
+        },
+        "announce": {
+          "date": "2027-06-04",
+          "time": null,
+          "raw": "20270604"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21708&houseSn=1",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021241&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+        "summary": "통합공공임대 65호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "보증금",
+            "value": "9,028,000원"
+          },
+          {
+            "label": "월 임대료",
+            "value": "82,430원"
+          },
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
       {
         "id": "myhome:21707",
         "source": "myhome",
@@ -46127,54 +46239,6 @@
           {
             "label": "문의",
             "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
-        "id": "myhome:21672",
-        "source": "myhome",
-        "category": "housing",
-        "title": "장애인 자립특화형 주택 여기가 입주자 모집공고(경기도 김포시)",
-        "org": "LH",
-        "kind": "매입임대",
-        "region": {
-          "sido": "경기도",
-          "sigungu": "김포시",
-          "scope": "local"
-        },
-        "postedDate": "2026-12-15",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 12/23~12/28. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "ranked",
-          "from": "2026-12-23",
-          "until": "2026-12-28"
-        },
-        "announce": {
-          "date": "2027-01-05",
-          "time": null,
-          "raw": "20270105"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21672",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021213&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-        "summary": "매입임대 2호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "문의",
-            "value": "운영기관 연락처 : 02-2648-2252"
           }
         ]
       },
