@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T05:30:02+09:00",
+  "generatedAt": "2026-12-30T02:00:01+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-29T05:30:02+09:00",
+      "fetchedAt": "2026-12-30T02:00:01+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,7 +14,7 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-29T05:30:02+09:00",
+      "fetchedAt": "2026-12-30T02:00:01+09:00",
       "itemCount": 829,
       "error": null
     },
@@ -22,7 +22,7 @@
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-29T05:30:02+09:00",
+      "fetchedAt": "2026-12-30T02:00:01+09:00",
       "itemCount": 6,
       "error": null
     }
@@ -44508,8 +44508,64 @@
   ],
   "regional": {
     "status": "ok",
-    "fetchedAt": "2026-12-29T05:30:02+09:00",
+    "fetchedAt": "2026-12-30T02:00:01+09:00",
     "items": [
+      {
+        "id": "myhome:21710",
+        "source": "myhome",
+        "category": "housing",
+        "title": "문산당동1_(공임50년)예비입주자모집",
+        "org": "LH",
+        "kind": "50년임대",
+        "region": {
+          "sido": "경기도",
+          "sigungu": "파주시",
+          "scope": "local"
+        },
+        "postedDate": "2026-12-29",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/13~1/14. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-13",
+          "until": "2027-01-14"
+        },
+        "announce": {
+          "date": "2027-03-15",
+          "time": null,
+          "raw": "20270315"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21710&houseSn=1",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+        "summary": "50년임대 30호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "보증금",
+            "value": "26,744,000원"
+          },
+          {
+            "label": "월 임대료",
+            "value": "68,100원"
+          },
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
       {
         "id": "myhome:21709",
         "source": "myhome",
@@ -45799,118 +45855,6 @@
         ]
       },
       {
-        "id": "myhome:21679",
-        "source": "myhome",
-        "category": "housing",
-        "title": "양산시 행복주택 입주자격완화 예비입주자 모집공고(2026.12.15.공고)",
-        "org": "LH",
-        "kind": "행복주택",
-        "region": {
-          "sido": "경상남도",
-          "sigungu": "양산시",
-          "scope": "local"
-        },
-        "postedDate": "2026-12-15",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 12/28~12/29. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "ranked",
-          "from": "2026-12-28",
-          "until": "2026-12-29"
-        },
-        "announce": {
-          "date": "2027-03-15",
-          "time": null,
-          "raw": "20270315"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21679&houseSn=2",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021219&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-        "summary": "행복주택 85호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "보증금",
-            "value": "16,720,000원부터"
-          },
-          {
-            "label": "월 임대료",
-            "value": "84,430원부터"
-          },
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
-        "id": "myhome:21678",
-        "source": "myhome",
-        "category": "housing",
-        "title": "양산시 사송A1 및 사송A2 예비입주자 모집공고(2026.12.15.공고)",
-        "org": "LH",
-        "kind": "행복주택",
-        "region": {
-          "sido": "경상남도",
-          "sigungu": "양산시",
-          "scope": "local"
-        },
-        "postedDate": "2026-12-15",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 12/28~12/29. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "ranked",
-          "from": "2026-12-28",
-          "until": "2026-12-29"
-        },
-        "announce": {
-          "date": "2027-04-15",
-          "time": null,
-          "raw": "20270415"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21678&houseSn=1",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021220&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-        "summary": "행복주택 65호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "보증금",
-            "value": "59,200,000원부터"
-          },
-          {
-            "label": "월 임대료",
-            "value": "298,960원부터"
-          },
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
         "id": "myhome:21677",
         "source": "myhome",
         "category": "housing",
@@ -45959,62 +45903,6 @@
           {
             "label": "월 임대료",
             "value": "66,300원부터"
-          },
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
-        "id": "myhome:21676",
-        "source": "myhome",
-        "category": "housing",
-        "title": "광주하남·우산·영광단주 행복주택 입주자격완화 예비입주자 모집",
-        "org": "LH",
-        "kind": "행복주택",
-        "region": {
-          "sido": "전남광주통합특별시",
-          "sigungu": null,
-          "scope": "local"
-        },
-        "postedDate": "2026-12-15",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 12/28~12/29. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "ranked",
-          "from": "2026-12-28",
-          "until": "2026-12-29"
-        },
-        "announce": {
-          "date": "2027-04-30",
-          "time": null,
-          "raw": "20270430"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21676&houseSn=2",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021199&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-        "summary": "행복주택 60호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "보증금",
-            "value": "13,770,000원부터"
-          },
-          {
-            "label": "월 임대료",
-            "value": "82,620원부터"
           },
           {
             "label": "문의",
@@ -46127,62 +46015,6 @@
           {
             "label": "월 임대료",
             "value": "50,570원"
-          },
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
-        "id": "myhome:21673",
-        "source": "myhome",
-        "category": "housing",
-        "title": "광주선운2 신혼희망타운 A-1블록 행복주택(주거약자용) 입주자격완화 예비입주자 모집",
-        "org": "LH",
-        "kind": "행복주택",
-        "region": {
-          "sido": "전남광주통합특별시",
-          "sigungu": "광산구",
-          "scope": "local"
-        },
-        "postedDate": "2026-12-15",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 12/28~12/29. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "ranked",
-          "from": "2026-12-28",
-          "until": "2026-12-29"
-        },
-        "announce": {
-          "date": "2027-04-30",
-          "time": null,
-          "raw": "20270430"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21673&houseSn=1",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021200&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-        "summary": "행복주택 10호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "보증금",
-            "value": "67,400,000원"
-          },
-          {
-            "label": "월 임대료",
-            "value": "342,610원"
           },
           {
             "label": "문의",
@@ -47030,7 +46862,7 @@
           "ageKnown": false,
           "note": "자격은 원문 공고문에서 확인"
         },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21328",
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21328&houseSn=1",
         "applyUrl": "https://www.gbdc.co.kr/boardview/boardview.do?seqId=0000003638&BBS_ID=4c9b3e75-2935-4bcd-96be-62fb07903949&IPDS_IDX=a909c7bf-c6d5-4501-9cb5-3e511fefee38&BBS_TYPE=L&COLM1=notice&COLM1_CD=notice_02&COLM1_STATUS=&SEARCH_CONTITION=CPDS_SUBJECT_CONTENT&SEARCH_KEYWORD=&CURRENT_PAGE=1",
         "summary": "매입임대 36호",
         "changed": null,
