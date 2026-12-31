@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T05:30:04+09:00",
+  "generatedAt": "2027-01-01T02:00:05+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2026-12-31T05:30:04+09:00",
+      "fetchedAt": "2027-01-01T02:00:05+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,7 +14,7 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2026-12-31T05:30:04+09:00",
+      "fetchedAt": "2027-01-01T02:00:05+09:00",
       "itemCount": 829,
       "error": null
     },
@@ -22,12 +22,372 @@
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2026-12-31T05:30:04+09:00",
-      "itemCount": 8,
+      "fetchedAt": "2027-01-01T02:00:05+09:00",
+      "itemCount": 4,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "soco:6963",
+      "source": "soco",
+      "category": "housing",
+      "title": "청량리역 퀸즈W 청량리역 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "동대문구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-31",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2027-01-04",
+        "startTime": "00:00",
+        "endDate": "2027-01-05",
+        "endTime": "23:00",
+        "raw": "‘27. 01. 04. (월) 00:00 ~ 01. 05. (화) 23:00"
+      },
+      "announce": {
+        "date": "2027-01-06",
+        "time": "17:00",
+        "raw": "‘27. 01. 06. (수) 17:00"
+      },
+      "documentsRaw": "추후 개별 연락",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6963&menuNo=400008",
+      "applyUrl": "https://naver.me/5If8a9Q2",
+      "summary": "총 206세대 중 금회 추가모집 공공지원민간임대 예비자 모집",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=bf3772249a334915b39d76aa0ee5c6ed&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6962",
+      "source": "soco",
+      "category": "housing",
+      "title": "연신내역 루체스테이션 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "은평구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-31",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2027-01-04",
+        "startTime": "10:00",
+        "endDate": "2027-01-05",
+        "endTime": "23:00",
+        "raw": "‘27. 01. 04. (월) 10:00 ~ 01. 05. (화) 23:00"
+      },
+      "announce": {
+        "date": "2027-01-07",
+        "time": "17:00",
+        "raw": "‘27. 01. 07. (목) 17:00"
+      },
+      "documentsRaw": "‘27. 01. 11. (월) ~ 01. 13. (수)",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6962&menuNo=400008",
+      "applyUrl": "https://naver.me/xaTtpugD",
+      "summary": "총 264세대 중 금회 추가공급 공공지원민간임대 1세대 (일반공급 1세대)",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=690e070049944aee8a023033c07b2d29&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6961",
+      "source": "soco",
+      "category": "housing",
+      "title": "동묘앞역 동대문 영하우스 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "종로구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-31",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2027-01-04",
+        "startTime": "08:00",
+        "endDate": "2027-01-05",
+        "endTime": "23:00",
+        "raw": "‘27. 01. 04. (월) 08:00 ~ 01. 05. (화) 23:00"
+      },
+      "announce": {
+        "date": "2027-01-06",
+        "time": "17:00",
+        "raw": "‘27. 01. 06. (수) 17:00"
+      },
+      "documentsRaw": "‘27. 01. 07. (목) ~ 01. 11. (월)",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6961&menuNo=400008",
+      "applyUrl": "https://naver.me/Ghw6XAZW",
+      "summary": "총 238세대 중 금회 추가공급 공공지원민간임대 5세대 (특별공급 1세대, 일반공급 4세대)",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=9d4ea48cd80d473683902be30fbc7832&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6960",
+      "source": "soco",
+      "category": "housing",
+      "title": "미아사거리역 미아 헤리츠타워 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "성북구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-31",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2027-01-04",
+        "startTime": "09:00",
+        "endDate": "2027-01-06",
+        "endTime": "16:00",
+        "raw": "‘27. 01. 04. (월) 09:00 ~ 01. 06. (수) 16:00"
+      },
+      "announce": {
+        "date": "2027-01-07",
+        "time": "17:00",
+        "raw": "‘27. 01. 07. (목) 17:00"
+      },
+      "documentsRaw": "추후 개별 연락",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6960&menuNo=400008",
+      "applyUrl": "https://naver.me/551MTZ6O",
+      "summary": "총 254세대 중 금회 추가모집 공공지원민간임대 예비자 모집",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=bfa619253a5142fc924f05d7219adee2&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6959",
+      "source": "soco",
+      "category": "housing",
+      "title": "서초역 서초꽃마을 주얼리 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "서초구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-31",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2027-01-04",
+        "startTime": "10:00",
+        "endDate": "2027-01-04",
+        "endTime": "17:00",
+        "raw": "‘27. 01. 04. (월) 10:00 ~ 17:00"
+      },
+      "announce": {
+        "date": "2027-01-05",
+        "time": "15:00",
+        "raw": "‘27. 01. 05. (화) 15:00"
+      },
+      "documentsRaw": "개별연락",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6959&menuNo=400008",
+      "applyUrl": "https://seocho1502.qshop.ai",
+      "summary": "총 280세대 중 금회 추가모집 공공지원민간임대 5세대 (특별공급 1세대, 일반공급 4세대)",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=661186390fbe47c89cf5444f8fcb256a&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6958",
+      "source": "soco",
+      "category": "housing",
+      "title": "강변역 강변 스카이타워 추모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "광진구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-31",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2027-01-05",
+        "startTime": "10:00",
+        "endDate": "2027-01-07",
+        "endTime": "23:00",
+        "raw": "‘27. 01. 05. (화) 10:00 ~ 01. 07. (목) 23:00"
+      },
+      "announce": {
+        "date": "2027-01-11",
+        "time": "15:00",
+        "raw": "‘27. 01. 11. (월) 15:00"
+      },
+      "documentsRaw": "‘27. 01. 12. (화) ~ 01. 15. (금)",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6958&menuNo=400008",
+      "applyUrl": "https://www.gangbyeonskytower.co.kr",
+      "summary": "총 174세대 중 금회 추가모집 공공지원민간임대 8세대 (일반공급 8세대)",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=8ee795a271154132ab2e90e3ad4082b3&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6957",
+      "source": "soco",
+      "category": "housing",
+      "title": "공덕역 e·seo(이서) 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "마포구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-31",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2027-01-04",
+        "startTime": "00:00",
+        "endDate": "2027-01-06",
+        "endTime": "23:00",
+        "raw": "‘27. 01. 04. (월) 00:00 ~ 01. 06. (수) 23:00"
+      },
+      "announce": {
+        "date": "2027-01-07",
+        "time": "17:00",
+        "raw": "‘27. 01. 07. (목) 17:00"
+      },
+      "documentsRaw": "추후 개별 연락",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6957&menuNo=400008",
+      "applyUrl": "https://naver.me/5g4jrtSj",
+      "summary": "총 299세대 중 금회 추가모집 공공지원민간임대 6세대 (일반공급 6세대)",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=1956ae975ee44321bad529bb5b996e63&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6956",
+      "source": "soco",
+      "category": "housing",
+      "title": "상봉역 세이지움 상봉 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "중랑구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-31",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2027-01-04",
+        "startTime": "00:00",
+        "endDate": "2027-01-07",
+        "endTime": "23:00",
+        "raw": "‘27. 01. 04. (월) 00:00 ~ 01. 07. (목) 23:00"
+      },
+      "announce": {
+        "date": "2027-01-11",
+        "time": "17:00",
+        "raw": "‘27. 01. 11. (월) 17:00"
+      },
+      "documentsRaw": "추후 개별 연락",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6956&menuNo=400008",
+      "applyUrl": "https://naver.me/5t7wEJua",
+      "summary": "총 782세대 중 금회 추가모집 공공지원민간임대 예비자 모집",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=b195f7d184534db392e5f6a288a6d268&fileSn=1",
+      "facts": null
+    },
+    {
+      "id": "soco:6955",
+      "source": "soco",
+      "category": "housing",
+      "title": "화곡역 포르투나블루 추가모집",
+      "org": "서울시 청년안심주택(민간임대)",
+      "kind": "민간임대 추가모집",
+      "region": {
+        "sido": "서울특별시",
+        "sigungu": "강서구",
+        "scope": "local"
+      },
+      "postedDate": "2026-12-31",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2027-01-01",
+        "startTime": "00:00",
+        "endDate": "2027-01-04",
+        "endTime": "23:00",
+        "raw": "‘27. 01. 01. (금) 00:00 ~ 01. 04. (월) 23:00"
+      },
+      "announce": {
+        "date": "2027-01-06",
+        "time": "11:00",
+        "raw": "‘27. 01. 06. (수) 11:00"
+      },
+      "documentsRaw": "~ ‘27. 01. 07. (목)",
+      "eligibility": {
+        "ageMin": null,
+        "ageMax": null,
+        "ageKnown": false,
+        "note": "자격은 원문 공고문에서 확인"
+      },
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6955&menuNo=400008",
+      "applyUrl": "https://naver.me/GhwGkM6d",
+      "summary": "총 82세대 중 금회 추가모집 공공지원민간임대 5세대 (특별공급 1세대, 일반공급 4세대)",
+      "changed": null,
+      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=33f8a669cdf442cf8d2122ef08e6a71b&fileSn=1",
+      "facts": null
+    },
     {
       "id": "soco:6946",
       "source": "soco",
@@ -866,366 +1226,6 @@
       "summary": "총 206세대 중 금회 추가모집 공공지원민간임대 예비자 모집",
       "changed": null,
       "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=392b8dc490884804bd129887451c9029&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6933",
-      "source": "soco",
-      "category": "housing",
-      "title": "홍대입구역 맹그로브창천 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "서대문구",
-        "scope": "local"
-      },
-      "postedDate": "2026-12-10",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-12-14",
-        "startTime": "00:00",
-        "endDate": "2026-12-16",
-        "endTime": "23:00",
-        "raw": "‘26. 12. 14. (월) 00:00 ~ 12. 16. (수) 23:00"
-      },
-      "announce": {
-        "date": "2026-12-18",
-        "time": "17:00",
-        "raw": "‘26. 12. 18. (금) 17:00"
-      },
-      "documentsRaw": "‘26. 12. 21. (월) ~ 12. 23. (수) 23:00",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6933&menuNo=400008",
-      "applyUrl": "https://changcheon.mangrove.city",
-      "summary": "총 288세대 중 금회 추가모집 공공지원민간임대 93세대 (특별공급 5세대, 일반공급 88세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=72800aa5689e47ecb5602c5c1e63d8cb&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6932",
-      "source": "soco",
-      "category": "housing",
-      "title": "대흥역 리마크빌 마포 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "마포구",
-        "scope": "local"
-      },
-      "postedDate": "2026-12-10",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-12-14",
-        "startTime": "10:00",
-        "endDate": "2026-12-16",
-        "endTime": "18:00",
-        "raw": "‘26. 12. 14. (월) 10:00 ~ 12. 16. (수) 18:00"
-      },
-      "announce": {
-        "date": "2026-12-18",
-        "time": "10:00",
-        "raw": "‘26. 12. 18. (금) 10:00"
-      },
-      "documentsRaw": "추후 개별 연락",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6932&menuNo=400008",
-      "applyUrl": "https://remarkvillmapo.com/",
-      "summary": "총 499세대 중 금회 추가모집 공공지원민간임대 99세대 (일반공급 99세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=f463607a176e46109076b90307f58ed9&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6931",
-      "source": "soco",
-      "category": "housing",
-      "title": "마장역 한영스테이 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "성동구",
-        "scope": "local"
-      },
-      "postedDate": "2026-12-10",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-12-16",
-        "startTime": "00:00",
-        "endDate": "2026-12-17",
-        "endTime": "23:00",
-        "raw": "‘26. 12. 16. (수) 00:00 ~ 12. 17. (목) 23:00"
-      },
-      "announce": {
-        "date": "2026-12-18",
-        "time": "17:00",
-        "raw": "‘26. 12. 18. (금) 17:00"
-      },
-      "documentsRaw": "‘26. 12. 19. (토) ~ 12. 21.(월)",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6931&menuNo=400008",
-      "applyUrl": "https://hy-stay.com",
-      "summary": "총 130세대 중 금회 추가공급 공공지원민간임대 8세대(특별공급 3세대, 일반공급 5세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=51667401b40d4908a4c29e6d0739c36f&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6930",
-      "source": "soco",
-      "category": "housing",
-      "title": "교대역 도무스서초 최초모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 최초모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "서초구",
-        "scope": "local"
-      },
-      "postedDate": "2026-12-08",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-12-16",
-        "startTime": "09:00",
-        "endDate": "2026-12-20",
-        "endTime": "23:00",
-        "raw": "‘26. 12. 16. (수) 09:00 ~ 12. 20. (일) 23:00"
-      },
-      "announce": {
-        "date": "2026-12-21",
-        "time": "17:00",
-        "raw": "‘26. 12. 21. (월) 17:00"
-      },
-      "documentsRaw": "‘26. 12. 21. (월) ~ 12. 26. (토)",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6930&menuNo=400008",
-      "applyUrl": "https://domussc.com",
-      "summary": "총 76세대 중 공공지원민간임대 42세대 (특별공급 9세대, 일반공급 33세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=1ec5ba5232f0460fb35ddb652607175d&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6929",
-      "source": "soco",
-      "category": "housing",
-      "title": "미아사거리역 미아 헤리츠타워 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "성북구",
-        "scope": "local"
-      },
-      "postedDate": "2026-12-03",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-12-07",
-        "startTime": "09:00",
-        "endDate": "2026-12-09",
-        "endTime": "17:00",
-        "raw": "‘26. 12. 07. (월) 09:00 ~ 12. 09. (수) 17:00"
-      },
-      "announce": {
-        "date": "2026-12-10",
-        "time": "17:00",
-        "raw": "‘26. 12. 10. (목) 17:00"
-      },
-      "documentsRaw": "추후 개별 연락",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6929&menuNo=400008",
-      "applyUrl": "https://naver.me/FWTZtUJF",
-      "summary": "총 254세대 중 금회 추가모집 공공지원민간임대 예비자 모집",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=82d306bf6dc44c5dbc3582c64b28370c&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6928",
-      "source": "soco",
-      "category": "housing",
-      "title": "왕십리역 라봄성동 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "성동구",
-        "scope": "local"
-      },
-      "postedDate": "2026-12-03",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-12-04",
-        "startTime": "10:00",
-        "endDate": "2026-12-07",
-        "endTime": "10:00",
-        "raw": "‘26. 12. 04. (금) 10:00 ~ 12. 07. (월) 10:00"
-      },
-      "announce": {
-        "date": "2026-12-09",
-        "time": "13:00",
-        "raw": "‘26. 12. 09. (수) 13:00"
-      },
-      "documentsRaw": "개별 안내",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6928&menuNo=400008",
-      "applyUrl": "https://naver.me/IFEx4dc7",
-      "summary": "총 346세대 중 금회 추가모집 공공지원민간임대 예비자 모집",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=afc0bb01425f42d593ed184be4454e30&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6927",
-      "source": "soco",
-      "category": "housing",
-      "title": "공덕역 e·seo(이서) 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "마포구",
-        "scope": "local"
-      },
-      "postedDate": "2026-12-03",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-12-07",
-        "startTime": "00:00",
-        "endDate": "2026-12-09",
-        "endTime": "23:00",
-        "raw": "‘26. 12. 07. (월) 00:00 ~ 12. 09. (수) 23:00"
-      },
-      "announce": {
-        "date": "2026-12-10",
-        "time": "17:00",
-        "raw": "‘26. 12. 10. (목) 17:00"
-      },
-      "documentsRaw": "추후 개별 연락",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6927&menuNo=400008",
-      "applyUrl": "https://naver.me/xF4dALkS",
-      "summary": "총 299세대 중 금회 추가모집 공공지원민간임대 16세대 (일반공급 16세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=6f0972c16d054632957fbde4d5b3d7b4&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6926",
-      "source": "soco",
-      "category": "housing",
-      "title": "종암경찰서역(예정) 라온프라이빗 종암 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "성북구",
-        "scope": "local"
-      },
-      "postedDate": "2026-12-03",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-12-07",
-        "startTime": "10:00",
-        "endDate": "2026-12-07",
-        "endTime": "16:00",
-        "raw": "‘26. 12. 07. (월) 10:00 ~ 16:00"
-      },
-      "announce": {
-        "date": "2026-12-08",
-        "time": "16:00",
-        "raw": "‘26. 12. 08. (화) 16:00"
-      },
-      "documentsRaw": "‘26. 12. 09 (수) ~ 12. 11. (금)",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6926&menuNo=400008",
-      "applyUrl": "https://라온프라이빗종암.com",
-      "summary": "총 290세대 중 금회 추가모집 공공지원민간임대 1세대 (일반공급 1세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=b0c649d7faea44e999472138e4898136&fileSn=1",
-      "facts": null
-    },
-    {
-      "id": "soco:6925",
-      "source": "soco",
-      "category": "housing",
-      "title": "양재역 도곡 더써밋타워 추가모집",
-      "org": "서울시 청년안심주택(민간임대)",
-      "kind": "민간임대 추가모집",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "강남구",
-        "scope": "local"
-      },
-      "postedDate": "2026-12-03",
-      "apply": {
-        "status": "datetime",
-        "startDate": "2026-12-07",
-        "startTime": "10:00",
-        "endDate": "2026-12-07",
-        "endTime": "18:00",
-        "raw": "‘26. 12. 07. (월) 10:00 ~ 18:00"
-      },
-      "announce": {
-        "date": "2026-12-08",
-        "time": "14:00",
-        "raw": "‘26. 12. 08. (화) 14:00"
-      },
-      "documentsRaw": "‘26. 12. 09. (수)",
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6925&menuNo=400008",
-      "applyUrl": "https://www.dg-summit.co.kr/",
-      "summary": "총 209세대 중 금회 추가모집 공공지원민간임대 1세대 (일반공급 1세대)",
-      "changed": null,
-      "noticeUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=c91e0881a87d49a1baf17e27e7adc642&fileSn=1",
       "facts": null
     },
     {
@@ -4405,7 +4405,7 @@
         "startTime": null,
         "endDate": null,
         "endTime": null,
-        "raw": "2027/7/25까지로 적혀 있지만 예산이나 인원이 차면 먼저 끝날 수 있어요. 신청 전에 원문을 확인하세요. 신청기한 원문: 2023.09.06~2027.07.25",
+        "raw": "7/25까지로 적혀 있지만 예산이나 인원이 차면 먼저 끝날 수 있어요. 신청 전에 원문을 확인하세요. 신청기한 원문: 2023.09.06~2027.07.25",
         "window": "long",
         "until": "2027-07-25"
       },
@@ -5488,14 +5488,12 @@
       },
       "postedDate": "2022-10-26",
       "apply": {
-        "status": "unknown",
-        "startDate": null,
+        "status": "date",
+        "startDate": "2026-01-01",
         "startTime": null,
-        "endDate": null,
+        "endDate": "2026-12-31",
         "endTime": null,
-        "raw": "12/31까지로 적혀 있지만 예산이나 인원이 차면 먼저 끝날 수 있어요. 신청 전에 원문을 확인하세요. 신청기한 원문: 2026.01.01~2026.12.31",
-        "window": "long",
-        "until": "2026-12-31"
+        "raw": "2026.01.01~2026.12.31"
       },
       "announce": null,
       "documentsRaw": null,
@@ -20289,7 +20287,7 @@
         "startTime": null,
         "endDate": null,
         "endTime": null,
-        "raw": "2027/4/30까지로 적혀 있지만 예산이나 인원이 차면 먼저 끝날 수 있어요. 신청 전에 원문을 확인하세요. 신청기한 원문: 2026.05.01~2027.04.30",
+        "raw": "4/30까지로 적혀 있지만 예산이나 인원이 차면 먼저 끝날 수 있어요. 신청 전에 원문을 확인하세요. 신청기한 원문: 2026.05.01~2027.04.30",
         "window": "long",
         "until": "2027-04-30"
       },
@@ -21686,14 +21684,12 @@
       },
       "postedDate": "2025-03-25",
       "apply": {
-        "status": "unknown",
-        "startDate": null,
+        "status": "date",
+        "startDate": "2026-01-01",
         "startTime": null,
-        "endDate": null,
+        "endDate": "2026-12-31",
         "endTime": null,
-        "raw": "12/31까지로 적혀 있지만 예산이나 인원이 차면 먼저 끝날 수 있어요. 신청 전에 원문을 확인하세요. 신청기한 원문: 2026.01.01~2026.12.31",
-        "window": "long",
-        "until": "2026-12-31"
+        "raw": "2026.01.01~2026.12.31"
       },
       "announce": null,
       "documentsRaw": null,
@@ -22307,14 +22303,12 @@
       },
       "postedDate": "2026-01-23",
       "apply": {
-        "status": "unknown",
-        "startDate": null,
+        "status": "date",
+        "startDate": "2026-02-01",
         "startTime": null,
-        "endDate": null,
+        "endDate": "2026-12-31",
         "endTime": null,
-        "raw": "12/31까지로 적혀 있지만 예산이나 인원이 차면 먼저 끝날 수 있어요. 신청 전에 원문을 확인하세요. 신청기한 원문: 2026.02.01~2026.12.31",
-        "window": "long",
-        "until": "2026-12-31"
+        "raw": "2026.02.01~2026.12.31"
       },
       "announce": null,
       "documentsRaw": null,
@@ -26279,14 +26273,12 @@
       },
       "postedDate": "2025-11-19",
       "apply": {
-        "status": "unknown",
-        "startDate": null,
+        "status": "date",
+        "startDate": "2026-02-01",
         "startTime": null,
-        "endDate": null,
+        "endDate": "2026-12-31",
         "endTime": null,
-        "raw": "12/31까지로 적혀 있지만 예산이나 인원이 차면 먼저 끝날 수 있어요. 신청 전에 원문을 확인하세요. 신청기한 원문: 2026.02.01~2026.12.31",
-        "window": "long",
-        "until": "2026-12-31"
+        "raw": "2026.02.01~2026.12.31"
       },
       "announce": null,
       "documentsRaw": null,
@@ -29529,14 +29521,12 @@
       },
       "postedDate": "2025-09-22",
       "apply": {
-        "status": "unknown",
-        "startDate": null,
+        "status": "date",
+        "startDate": "2026-01-01",
         "startTime": null,
-        "endDate": null,
+        "endDate": "2026-12-31",
         "endTime": null,
-        "raw": "12/31까지로 적혀 있지만 예산이나 인원이 차면 먼저 끝날 수 있어요. 신청 전에 원문을 확인하세요. 신청기한 원문: 2026. 1. 1. ~ 2026. 12. 31. ※ 공고문 확인 필수",
-        "window": "long",
-        "until": "2026-12-31"
+        "raw": "2026. 1. 1. ~ 2026. 12. 31. ※ 공고문 확인 필수"
       },
       "announce": null,
       "documentsRaw": null,
@@ -31490,14 +31480,12 @@
       },
       "postedDate": "2021-09-23",
       "apply": {
-        "status": "unknown",
+        "status": "date",
         "startDate": null,
         "startTime": null,
-        "endDate": null,
+        "endDate": "2026-12-31",
         "endTime": null,
-        "raw": "12/31까지로 적혀 있지만 예산이나 인원이 차면 먼저 끝날 수 있어요. 신청 전에 원문을 확인하세요. 신청기한 원문: 2026. 12. 31.까지",
-        "window": "long",
-        "until": "2026-12-31"
+        "raw": "2026. 12. 31.까지"
       },
       "announce": null,
       "documentsRaw": null,
@@ -34545,8 +34533,7 @@
         "startTime": null,
         "endDate": null,
         "endTime": null,
-        "raw": "접수가 끝났다고 안내된 사업이에요. 다음 모집은 원문에서 확인하세요. 안내 원문: 예산소진으로 2026. 7. 29.(수) 18:00 사업신청이 마감되었습니다.",
-        "window": "ended"
+        "raw": "상시신청"
       },
       "announce": null,
       "documentsRaw": null,
@@ -34592,13 +34579,12 @@
       },
       "postedDate": "2026-01-02",
       "apply": {
-        "status": "unknown",
-        "startDate": null,
+        "status": "date",
+        "startDate": "2026-01-19",
         "startTime": null,
-        "endDate": null,
+        "endDate": "2026-12-31",
         "endTime": null,
-        "raw": "접수가 끝났다고 안내된 사업이에요. 다음 모집은 원문에서 확인하세요. 안내 원문: 2026년 중개수수료 지원사업은 예산 소진으로 사업이 종료되었음을 알려드립니다.",
-        "window": "ended"
+        "raw": "2026.01.19~2026.12.31"
       },
       "announce": null,
       "documentsRaw": null,
@@ -40326,14 +40312,12 @@
       },
       "postedDate": "2023-11-14",
       "apply": {
-        "status": "unknown",
-        "startDate": null,
+        "status": "date",
+        "startDate": "2026-01-27",
         "startTime": null,
-        "endDate": null,
+        "endDate": "2026-12-31",
         "endTime": null,
-        "raw": "12/31까지로 적혀 있지만 예산이나 인원이 차면 먼저 끝날 수 있어요. 신청 전에 원문을 확인하세요. 신청기한 원문: 2026. 1. 27. ~ 2026. 12. 31. / 신청 접수 조기 마감 등으로 공고 기간 전 신청이 종료될 수 있으며, 공고문 확인 필수",
-        "window": "long",
-        "until": "2026-12-31"
+        "raw": "2026. 1. 27. ~ 2026. 12. 31. / 신청 접수 조기 마감 등으로 공고 기간 전 신청이 종료될 수 있으며, 공고문 확인 필수"
       },
       "announce": null,
       "documentsRaw": null,
@@ -44422,192 +44406,596 @@
           "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
         }
       ]
-    },
-    {
-      "id": "myhome:19834",
-      "source": "myhome",
-      "category": "housing",
-      "title": "2026 다자녀 전세임대 입주자 수시모집 공고",
-      "org": "LH",
-      "kind": "전세임대",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": null,
-        "scope": "local"
-      },
-      "postedDate": "2026-03-24",
-      "apply": {
-        "status": "unknown",
-        "startDate": null,
-        "startTime": null,
-        "endDate": null,
-        "endTime": null,
-        "raw": "접수 3/24~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요."
-      },
-      "announce": {
-        "date": "2027-02-26",
-        "time": null,
-        "raw": "20270226"
-      },
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19834",
-      "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019546&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-      "summary": "전세임대 2250호",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "문의",
-          "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-        }
-      ]
-    },
-    {
-      "id": "myhome:19833",
-      "source": "myhome",
-      "category": "housing",
-      "title": "2026년 신혼·신생아 전세임대 I 입주자 수시모집 공고",
-      "org": "LH",
-      "kind": "전세임대",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": null,
-        "scope": "local"
-      },
-      "postedDate": "2026-03-24",
-      "apply": {
-        "status": "unknown",
-        "startDate": null,
-        "startTime": null,
-        "endDate": null,
-        "endTime": null,
-        "raw": "접수 3/24~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요."
-      },
-      "announce": {
-        "date": "2027-02-26",
-        "time": null,
-        "raw": "20270226"
-      },
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19833",
-      "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019550&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-      "summary": "전세임대 5700호",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "문의",
-          "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-        }
-      ]
-    },
-    {
-      "id": "myhome:19832",
-      "source": "myhome",
-      "category": "housing",
-      "title": "2026년 신혼·신생아 전세임대Ⅱ 입주자 수시모집 공고",
-      "org": "LH",
-      "kind": "전세임대",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": null,
-        "scope": "local"
-      },
-      "postedDate": "2026-03-24",
-      "apply": {
-        "status": "unknown",
-        "startDate": null,
-        "startTime": null,
-        "endDate": null,
-        "endTime": null,
-        "raw": "접수 3/24~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요."
-      },
-      "announce": {
-        "date": "2027-02-26",
-        "time": null,
-        "raw": "20270226"
-      },
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19832",
-      "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019551&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-      "summary": "전세임대 1170호",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "문의",
-          "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-        }
-      ]
-    },
-    {
-      "id": "myhome:19631",
-      "source": "myhome",
-      "category": "housing",
-      "title": "2026년 청년 전세임대 1순위 입주자 수시모집",
-      "org": "LH",
-      "kind": "전세임대",
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": null,
-        "scope": "local"
-      },
-      "postedDate": "2026-02-24",
-      "apply": {
-        "status": "unknown",
-        "startDate": null,
-        "startTime": null,
-        "endDate": null,
-        "endTime": null,
-        "raw": "접수 2/24~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요."
-      },
-      "announce": {
-        "date": "2027-01-31",
-        "time": null,
-        "raw": "20270131"
-      },
-      "documentsRaw": null,
-      "eligibility": {
-        "ageMin": null,
-        "ageMax": null,
-        "ageKnown": false,
-        "note": "자격은 원문 공고문에서 확인"
-      },
-      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19631",
-      "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019376&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-      "summary": "전세임대 7,000호",
-      "changed": null,
-      "noticeUrl": null,
-      "facts": [
-        {
-          "label": "문의",
-          "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-        }
-      ]
     }
   ],
   "regional": {
     "status": "ok",
-    "fetchedAt": "2026-12-31T05:30:04+09:00",
+    "fetchedAt": "2027-01-01T02:00:05+09:00",
     "items": [
+      {
+        "id": "myhome:21743",
+        "source": "myhome",
+        "category": "housing",
+        "title": "2026년 4차 대구경북지역 신혼ㆍ신생아Ⅱ(전세형) 입주자 모집공고",
+        "org": "LH",
+        "kind": "매입임대",
+        "region": {
+          "sido": null,
+          "sigungu": null,
+          "scope": "unknown"
+        },
+        "postedDate": "2026-12-31",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/11~1/13. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-11",
+          "until": "2027-01-13"
+        },
+        "announce": {
+          "date": "2027-03-11",
+          "time": null,
+          "raw": "20270311"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21743",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021273&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+        "summary": "매입임대 60호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
+      {
+        "id": "myhome:21742",
+        "source": "myhome",
+        "category": "housing",
+        "title": "2026년 4차 대구경북지역 신혼ㆍ신생아Ⅰ매입임대 입주자 모집공고",
+        "org": "LH",
+        "kind": "매입임대",
+        "region": {
+          "sido": null,
+          "sigungu": null,
+          "scope": "unknown"
+        },
+        "postedDate": "2026-12-31",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/11~1/13. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-11",
+          "until": "2027-01-13"
+        },
+        "announce": {
+          "date": "2027-03-11",
+          "time": null,
+          "raw": "20270311"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21742",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021272&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+        "summary": "매입임대 95호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
+      {
+        "id": "myhome:21741",
+        "source": "myhome",
+        "category": "housing",
+        "title": "2026년 4차 대구경북지역 청년매입임대 입주자 모집공고",
+        "org": "LH",
+        "kind": "매입임대",
+        "region": {
+          "sido": null,
+          "sigungu": null,
+          "scope": "unknown"
+        },
+        "postedDate": "2026-12-31",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/11~1/13. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-11",
+          "until": "2027-01-13"
+        },
+        "announce": {
+          "date": "2027-03-11",
+          "time": null,
+          "raw": "20270311"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21741",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021271&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+        "summary": "매입임대 271호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
+      {
+        "id": "myhome:21740",
+        "source": "myhome",
+        "category": "housing",
+        "title": "완도중도 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.31.공고)",
+        "org": "LH",
+        "kind": "통합공공임대",
+        "region": {
+          "sido": "전남광주통합특별시",
+          "sigungu": "완도군",
+          "scope": "local"
+        },
+        "postedDate": "2026-12-31",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/15~1/20. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-15",
+          "until": "2027-01-20"
+        },
+        "announce": {
+          "date": "2027-06-03",
+          "time": null,
+          "raw": "20270603"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21740&houseSn=1",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021214&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+        "summary": "통합공공임대 90호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "보증금",
+            "value": "8,906,000원"
+          },
+          {
+            "label": "월 임대료",
+            "value": "128,180원"
+          },
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
+      {
+        "id": "myhome:21739",
+        "source": "myhome",
+        "category": "housing",
+        "title": "[경기 군포·안산시] 26년 3차 기숙사형 청년주택 예비입주자 모집공고",
+        "org": "LH",
+        "kind": "매입임대",
+        "region": {
+          "sido": "경기도",
+          "sigungu": "군포시",
+          "scope": "local"
+        },
+        "postedDate": "2026-12-30",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/11~1/13. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-11",
+          "until": "2027-01-13"
+        },
+        "announce": {
+          "date": "2027-03-19",
+          "time": null,
+          "raw": "20270319"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21739",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021260&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+        "summary": "매입임대 10호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
+      {
+        "id": "myhome:21738",
+        "source": "myhome",
+        "category": "housing",
+        "title": "[기존임차인]세종시 분양전환형 든든전세주택 입주자 모집공고",
+        "org": "LH",
+        "kind": "매입임대",
+        "region": {
+          "sido": "세종특별자치시",
+          "sigungu": null,
+          "scope": "local"
+        },
+        "postedDate": "2026-12-30",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/11~1/13. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-11",
+          "until": "2027-01-13"
+        },
+        "announce": {
+          "date": "2027-02-22",
+          "time": null,
+          "raw": "20270222"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21738",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021269&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+        "summary": "매입임대 10호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
+      {
+        "id": "myhome:21737",
+        "source": "myhome",
+        "category": "housing",
+        "title": "세종시 분양전환형 든든전세주택 입주자 모집공고",
+        "org": "LH",
+        "kind": "매입임대",
+        "region": {
+          "sido": "세종특별자치시",
+          "sigungu": null,
+          "scope": "local"
+        },
+        "postedDate": "2026-12-30",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/11~1/13. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-11",
+          "until": "2027-01-13"
+        },
+        "announce": {
+          "date": "2027-02-22",
+          "time": null,
+          "raw": "20270222"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21737",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021274&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+        "summary": "매입임대 38호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
+      {
+        "id": "myhome:21735",
+        "source": "myhome",
+        "category": "housing",
+        "title": "[경기남부] 수원시 청년 매입임대주택 예비입주자 모집공고",
+        "org": "LH",
+        "kind": "매입임대",
+        "region": {
+          "sido": "경기도",
+          "sigungu": null,
+          "scope": "local"
+        },
+        "postedDate": "2026-12-30",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/11~1/13. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-11",
+          "until": "2027-01-13"
+        },
+        "announce": {
+          "date": "2027-03-31",
+          "time": null,
+          "raw": "20270331"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21735",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021250&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+        "summary": "매입임대 168호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
+      {
+        "id": "myhome:21734",
+        "source": "myhome",
+        "category": "housing",
+        "title": "[전남광주통합특별시 해남군] 다자녀 매입임대주택 예비입주자 모집 공고",
+        "org": "LH",
+        "kind": "매입임대",
+        "region": {
+          "sido": "전남광주통합특별시",
+          "sigungu": "해남군",
+          "scope": "local"
+        },
+        "postedDate": "2026-12-30",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/11~1/15. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-11",
+          "until": "2027-01-15"
+        },
+        "announce": {
+          "date": "2027-03-31",
+          "time": null,
+          "raw": "20270331"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21734",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021251&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+        "summary": "매입임대 10호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
+      {
+        "id": "myhome:21733",
+        "source": "myhome",
+        "category": "housing",
+        "title": "[전남광주통합특별시 해남군] 일반 매입임대주택 예비입주자 모집 공고",
+        "org": "LH",
+        "kind": "매입임대",
+        "region": {
+          "sido": "전남광주통합특별시",
+          "sigungu": "해남군",
+          "scope": "local"
+        },
+        "postedDate": "2026-12-30",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/11~1/15. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-11",
+          "until": "2027-01-15"
+        },
+        "announce": {
+          "date": "2027-03-31",
+          "time": null,
+          "raw": "20270331"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21733",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021252&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+        "summary": "매입임대 2호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
+      {
+        "id": "myhome:21729",
+        "source": "myhome",
+        "category": "housing",
+        "title": "[경기남부] 신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고",
+        "org": "LH",
+        "kind": "매입임대",
+        "region": {
+          "sido": "경기도",
+          "sigungu": null,
+          "scope": "local"
+        },
+        "postedDate": "2026-12-30",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/11~1/13. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-11",
+          "until": "2027-01-13"
+        },
+        "announce": {
+          "date": "2027-03-31",
+          "time": null,
+          "raw": "20270331"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21729",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021245&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+        "summary": "매입임대 142호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
+      {
+        "id": "myhome:21728",
+        "source": "myhome",
+        "category": "housing",
+        "title": "[경기남부] 신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
+        "org": "LH",
+        "kind": "매입임대",
+        "region": {
+          "sido": "경기도",
+          "sigungu": null,
+          "scope": "local"
+        },
+        "postedDate": "2026-12-30",
+        "apply": {
+          "status": "unknown",
+          "startDate": null,
+          "startTime": null,
+          "endDate": null,
+          "endTime": null,
+          "raw": "접수 1/11~1/13. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
+          "window": "ranked",
+          "from": "2027-01-11",
+          "until": "2027-01-13"
+        },
+        "announce": {
+          "date": "2027-03-31",
+          "time": null,
+          "raw": "20270331"
+        },
+        "documentsRaw": null,
+        "eligibility": {
+          "ageMin": null,
+          "ageMax": null,
+          "ageKnown": false,
+          "note": "자격은 원문 공고문에서 확인"
+        },
+        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21728",
+        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021246&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+        "summary": "매입임대 256호",
+        "changed": null,
+        "noticeUrl": null,
+        "facts": [
+          {
+            "label": "문의",
+            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
+          }
+        ]
+      },
       {
         "id": "myhome:21725",
         "source": "myhome",
@@ -46257,62 +46645,6 @@
         ]
       },
       {
-        "id": "myhome:21659",
-        "source": "myhome",
-        "category": "housing",
-        "title": "제천서부 통합공공임대주택 최초 입주자모집공고",
-        "org": "LH",
-        "kind": "통합공공임대",
-        "region": {
-          "sido": "충청북도",
-          "sigungu": "제천시",
-          "scope": "local"
-        },
-        "postedDate": "2026-12-10",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 12/28~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "ranked",
-          "from": "2026-12-28",
-          "until": "2026-12-31"
-        },
-        "announce": {
-          "date": "2027-05-07",
-          "time": null,
-          "raw": "20270507"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21659&houseSn=1",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
-        "summary": "통합공공임대 42호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "보증금",
-            "value": "12,294,000원"
-          },
-          {
-            "label": "월 임대료",
-            "value": "136,990원"
-          },
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
         "id": "myhome:21653",
         "source": "myhome",
         "category": "housing",
@@ -46477,62 +46809,6 @@
         ]
       },
       {
-        "id": "myhome:21607",
-        "source": "myhome",
-        "category": "housing",
-        "title": "완주삼례A-1 행복주택 입주자격완화 입주자 모집(동호지정,선계약후검증)",
-        "org": "LH",
-        "kind": "행복주택",
-        "region": {
-          "sido": "전북특별자치도",
-          "sigungu": "완주군",
-          "scope": "local"
-        },
-        "postedDate": "2026-11-24",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 12/10~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "ranked",
-          "from": "2026-12-10",
-          "until": "2026-12-31"
-        },
-        "announce": {
-          "date": "2026-12-31",
-          "time": null,
-          "raw": "20261231"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21607&houseSn=1",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021128&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-        "summary": "행복주택 5호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "보증금",
-            "value": "13,192,000원"
-          },
-          {
-            "label": "월 임대료",
-            "value": "68,150원"
-          },
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
         "id": "myhome:21333",
         "source": "myhome",
         "category": "housing",
@@ -46689,62 +46965,6 @@
         ]
       },
       {
-        "id": "myhome:21161",
-        "source": "myhome",
-        "category": "housing",
-        "title": "남원노암단지 영구임대주택 입주자격완화 예비입주자 모집공고",
-        "org": "LH",
-        "kind": "영구임대",
-        "region": {
-          "sido": "전북특별자치도",
-          "sigungu": "남원시",
-          "scope": "local"
-        },
-        "postedDate": "2026-09-07",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 9/21~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "ranked",
-          "from": "2026-09-21",
-          "until": "2026-12-31"
-        },
-        "announce": {
-          "date": "2027-03-31",
-          "time": null,
-          "raw": "20270331"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21161&houseSn=1",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020649&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-        "summary": "영구임대 170호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "보증금",
-            "value": "2,520,000원"
-          },
-          {
-            "label": "월 임대료",
-            "value": "50,160원"
-          },
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
         "id": "myhome:21083",
         "source": "myhome",
         "category": "housing",
@@ -46848,461 +47068,6 @@
           {
             "label": "월 임대료",
             "value": "55,970원부터"
-          },
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
-        "id": "myhome:19834",
-        "source": "myhome",
-        "category": "housing",
-        "title": "2026 다자녀 전세임대 입주자 수시모집 공고",
-        "org": "LH",
-        "kind": "전세임대",
-        "region": {
-          "sido": null,
-          "sigungu": null,
-          "scope": "national"
-        },
-        "postedDate": "2026-03-24",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 3/24~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "long",
-          "until": "2026-12-31"
-        },
-        "announce": {
-          "date": "2027-02-26",
-          "time": null,
-          "raw": "20270226"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19834",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019546&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-        "summary": "전세임대 2250호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
-        "id": "myhome:19833",
-        "source": "myhome",
-        "category": "housing",
-        "title": "2026년 신혼·신생아 전세임대 I 입주자 수시모집 공고",
-        "org": "LH",
-        "kind": "전세임대",
-        "region": {
-          "sido": null,
-          "sigungu": null,
-          "scope": "national"
-        },
-        "postedDate": "2026-03-24",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 3/24~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "long",
-          "until": "2026-12-31"
-        },
-        "announce": {
-          "date": "2027-02-26",
-          "time": null,
-          "raw": "20270226"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19833",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019550&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-        "summary": "전세임대 5700호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
-        "id": "myhome:19832",
-        "source": "myhome",
-        "category": "housing",
-        "title": "2026년 신혼·신생아 전세임대Ⅱ 입주자 수시모집 공고",
-        "org": "LH",
-        "kind": "전세임대",
-        "region": {
-          "sido": null,
-          "sigungu": null,
-          "scope": "national"
-        },
-        "postedDate": "2026-03-24",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 3/24~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "long",
-          "until": "2026-12-31"
-        },
-        "announce": {
-          "date": "2027-02-26",
-          "time": null,
-          "raw": "20270226"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19832",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019551&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-        "summary": "전세임대 1170호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
-        "id": "myhome:19696",
-        "source": "myhome",
-        "category": "housing",
-        "title": "[청년신혼부부매입임대리츠주택] 충남당진 송산청광플러스원 입주자격완화 상시모집",
-        "org": "LH",
-        "kind": "매입임대",
-        "region": {
-          "sido": "충청남도",
-          "sigungu": "당진시",
-          "scope": "local"
-        },
-        "postedDate": "2026-03-16",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 3/16~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "long",
-          "until": "2026-12-31"
-        },
-        "announce": {
-          "date": "2027-02-26",
-          "time": null,
-          "raw": "20270226"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19696",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019433&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-        "summary": "매입임대 33호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
-        "id": "myhome:19677",
-        "source": "myhome",
-        "category": "housing",
-        "title": "김제검산1단지 영구임대주택 예비입주자 모집 공고(상시모집)",
-        "org": "LH",
-        "kind": "영구임대",
-        "region": {
-          "sido": "전북특별자치도",
-          "sigungu": "김제시",
-          "scope": "local"
-        },
-        "postedDate": "2025-12-01",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 1/1~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "long",
-          "until": "2026-12-31"
-        },
-        "announce": {
-          "date": "2027-03-31",
-          "time": null,
-          "raw": "20270331"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19677&houseSn=1",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019412&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-        "summary": "영구임대 211호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "보증금",
-            "value": "2,448,000원"
-          },
-          {
-            "label": "월 임대료",
-            "value": "48,720원"
-          },
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
-        "id": "myhome:19631",
-        "source": "myhome",
-        "category": "housing",
-        "title": "2026년 청년 전세임대 1순위 입주자 수시모집",
-        "org": "LH",
-        "kind": "전세임대",
-        "region": {
-          "sido": null,
-          "sigungu": null,
-          "scope": "national"
-        },
-        "postedDate": "2026-02-24",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 2/24~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "long",
-          "until": "2026-12-31"
-        },
-        "announce": {
-          "date": "2027-01-31",
-          "time": null,
-          "raw": "20270131"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19631",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019376&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-        "summary": "전세임대 7,000호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
-        "id": "myhome:19585",
-        "source": "myhome",
-        "category": "housing",
-        "title": "전주시(전주평화1,전주평화4) 영구임대주택 예비입주자 모집 공고(공고일:2026.02.10.)",
-        "org": "LH",
-        "kind": "영구임대",
-        "region": {
-          "sido": "전북특별자치도",
-          "sigungu": "전주시 완산구",
-          "scope": "local"
-        },
-        "postedDate": "2026-02-10",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 3/3~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "long",
-          "until": "2026-12-31"
-        },
-        "announce": {
-          "date": "2027-03-31",
-          "time": null,
-          "raw": "20270331"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19585&houseSn=2",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019241&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-        "summary": "영구임대 750호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "보증금",
-            "value": "2,603,000원"
-          },
-          {
-            "label": "월 임대료",
-            "value": "51,760원"
-          },
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
-        "id": "myhome:19575",
-        "source": "myhome",
-        "category": "housing",
-        "title": "동해유성,태백철암장미 입주자격완화 예비입주자 상시모집(26.02.02 공고)",
-        "org": "LH",
-        "kind": "국민임대",
-        "region": {
-          "sido": "강원특별자치도",
-          "sigungu": null,
-          "scope": "local"
-        },
-        "postedDate": "2026-02-02",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 2/12~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "long",
-          "until": "2026-12-31"
-        },
-        "announce": {
-          "date": "2026-12-31",
-          "time": null,
-          "raw": "20261231"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19575&houseSn=1",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019312&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-        "summary": "국민임대 85호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "보증금",
-            "value": "6,735,000원부터"
-          },
-          {
-            "label": "월 임대료",
-            "value": "47,120원부터"
-          },
-          {
-            "label": "문의",
-            "value": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)"
-          }
-        ]
-      },
-      {
-        "id": "myhome:19574",
-        "source": "myhome",
-        "category": "housing",
-        "title": "태백궁전 국민임대 입주자격완화 예비입주자 상시모집(26.02.02 공고)",
-        "org": "LH",
-        "kind": "국민임대",
-        "region": {
-          "sido": "강원특별자치도",
-          "sigungu": "태백시",
-          "scope": "local"
-        },
-        "postedDate": "2026-02-02",
-        "apply": {
-          "status": "unknown",
-          "startDate": null,
-          "startTime": null,
-          "endDate": null,
-          "endTime": null,
-          "raw": "접수 2/12~12/31. 1순위, 2순위로 나뉜 공고는 1순위 마감이 더 빨라요. 마감일은 원문에서 확인하세요.",
-          "window": "long",
-          "until": "2026-12-31"
-        },
-        "announce": {
-          "date": "2026-12-31",
-          "time": null,
-          "raw": "20261231"
-        },
-        "documentsRaw": null,
-        "eligibility": {
-          "ageMin": null,
-          "ageMax": null,
-          "ageKnown": false,
-          "note": "자격은 원문 공고문에서 확인"
-        },
-        "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19574&houseSn=1",
-        "applyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019307&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-        "summary": "국민임대 100호",
-        "changed": null,
-        "noticeUrl": null,
-        "facts": [
-          {
-            "label": "보증금",
-            "value": "9,902,000원"
-          },
-          {
-            "label": "월 임대료",
-            "value": "138,780원"
           },
           {
             "label": "문의",
