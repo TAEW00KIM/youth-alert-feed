@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T02:00:05+09:00",
+  "generatedAt": "2027-01-01T05:30:05+09:00",
   "sources": [
     {
       "id": "soco",
       "name": "서울 청년안심주택",
       "status": "ok",
-      "fetchedAt": "2027-01-01T02:00:05+09:00",
+      "fetchedAt": "2027-01-01T05:30:05+09:00",
       "itemCount": 30,
       "error": null
     },
@@ -14,15 +14,15 @@
       "id": "gov24",
       "name": "보조금24",
       "status": "ok",
-      "fetchedAt": "2027-01-01T02:00:05+09:00",
-      "itemCount": 829,
+      "fetchedAt": "2027-01-01T05:30:05+09:00",
+      "itemCount": 836,
       "error": null
     },
     {
       "id": "myhome",
       "name": "마이홈 LH",
       "status": "ok",
-      "fetchedAt": "2027-01-01T02:00:05+09:00",
+      "fetchedAt": "2027-01-01T05:30:05+09:00",
       "itemCount": 4,
       "error": null
     }
@@ -9540,6 +9540,108 @@
       ]
     },
     {
+      "id": "gov24:383000000209",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "2026년 청년 어학·자격시험 응시료 지원",
+      "org": "경기도 안양시",
+      "kind": "현금",
+      "region": {
+        "sido": "경기도",
+        "sigungu": "안양시",
+        "scope": "local"
+      },
+      "postedDate": "2023-02-01",
+      "apply": {
+        "status": "datetime",
+        "startDate": "2026-05-11",
+        "startTime": "09:00",
+        "endDate": "2026-12-04",
+        "endTime": "18:00",
+        "raw": "2026. 5.11.(월) 09:00~2026. 12. 4.(금) 18:00"
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 19,
+        "ageMax": 39,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인",
+        "ageSure": true,
+        "ageBasis": "❍ 지원대상 : 아래 요건을 충족하는 안양시 미취업 청년(19~39세)"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2104220&bnefType=all&svcId=383000000209",
+      "applyUrl": null,
+      "summary": "미취업 청년 대상 어학·자격시험 응시료 지원",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "❍ 지원내용 : 청년 어학·자격시험 응시료 지원\n▸ 1인당 연간 최대 30만원 실비 지원(지원횟수, 회당 지원금액 제한없음)\n단, 동일시험은 연 최대 3회까지 지원"
+        },
+        {
+          "label": "신청 방법",
+          "value": "직접입력"
+        },
+        {
+          "label": "문의",
+          "value": "안양시 청년정책관/031-8045-5787"
+        }
+      ]
+    },
+    {
+      "id": "gov24:383000000553",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "안양시 청년 이사비 지원",
+      "org": "경기도 안양시",
+      "kind": "현금",
+      "region": {
+        "sido": "경기도",
+        "sigungu": "안양시",
+        "scope": "local"
+      },
+      "postedDate": "2024-12-20",
+      "apply": {
+        "status": "unknown",
+        "startDate": null,
+        "startTime": null,
+        "endDate": null,
+        "endTime": null,
+        "raw": "(상반기) 3월 (하반기) 7월 예정"
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 19,
+        "ageMax": 39,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인",
+        "ageSure": true,
+        "ageBasis": "19세~39세 이하"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128512&bnefType=all&svcId=383000000553",
+      "applyUrl": null,
+      "summary": "이사비 및 중개보수비 포함하여 1인당 최대 50만원 한도내 실비 지원(생애 1회)",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "이사비 및 중개보수비 포함하여 1인당 최대 50만원 한도내 실비 지원(생애 1회)"
+        },
+        {
+          "label": "신청 방법",
+          "value": "기타 온라인신청"
+        },
+        {
+          "label": "문의",
+          "value": "경기도 안양시청 청년정책관/031-8045-5787"
+        }
+      ]
+    },
+    {
       "id": "gov24:386000000149",
       "source": "gov24",
       "category": "benefit",
@@ -10986,6 +11088,58 @@
       ]
     },
     {
+      "id": "gov24:402000000122",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "저소득층 교육바우처 지원",
+      "org": "경기도 군포시",
+      "kind": "기타(교육)",
+      "region": {
+        "sido": "경기도",
+        "sigungu": "군포시",
+        "scope": "local"
+      },
+      "postedDate": "2022-08-03",
+      "apply": {
+        "status": "date",
+        "startDate": "2026-01-02",
+        "startTime": null,
+        "endDate": "2026-01-09",
+        "endTime": null,
+        "raw": "2026.1.2. ~ 2026. 1. 9."
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 6,
+        "ageMax": 19,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인",
+        "ageSure": false,
+        "ageWideMin": 1,
+        "ageWideMax": 19
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810367&bnefType=all&svcId=402000000122",
+      "applyUrl": null,
+      "summary": "저소득층 학생수요에 맞는 각종 교과목 및 예체능, 평생교육 등 학원수강료및 도서비 지원",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "❍ 사업기간 : 2027. 1. ~ 12.\n❍ 대 상 : 300명 (초·중·고 각 100명)\n- 군포시 주민등록이 되어 있는 저소득층 초,중,고등학생\n- 저소득층(기초생활수급자, 차상위계층, 한부모가족) 1세대 1명 지원\n- 소득수준, 다자녀 등 가구원 구성형태 감안하여 우선순위 선정\n❍ 선정방법 : 각 동 행정복지센터에서 저소득층 대상자 추천\n❍ 사 업 비 : 432백만원(시비)\n- 초등학생 : 1인당 월 100,000원\n- 중·고등학생 : 1인당 월 130,000원\n❍ 지원방법 : 지역화폐(군포愛머니) 월 지원액 충전\n❍ 지원내용\n- 학원 수강료(교과목, 예체능, 평생교육, 컴퓨터, 제2외국어,\n논술 등 특기적성, 기타 진로 및 취업관련 학원 수업료)\n- 서점 교재비\n❍ 저소득층 학생수요에 맞는 각종 교과목 및 예체능, 평생교육, 정보화 등 다양한 범위 내 학원 수강료 및 서점 도서비를 지원\n❍ 카드형 지역화폐를 지급하여 골목경제 활성화에 기여\n❍ 저소득층 가정 1세대 1명 지원을 원칙으로 하여 수혜가구 확대\n※ 전년도 기 지원 수혜자 및 타 바우처수혜 중복자 제외"
+        },
+        {
+          "label": "신청 방법",
+          "value": "방문신청"
+        },
+        {
+          "label": "문의",
+          "value": "교육체육과/0313900784"
+        }
+      ]
+    },
+    {
       "id": "gov24:402000000126",
       "source": "gov24",
       "category": "benefit",
@@ -11084,6 +11238,108 @@
         {
           "label": "문의",
           "value": "일자리센터팀/031-390-4075"
+        }
+      ]
+    },
+    {
+      "id": "gov24:402000000146",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "청년 학자금대출 장기연체자 학자금상환 지원",
+      "org": "경기도 군포시",
+      "kind": "현금",
+      "region": {
+        "sido": "경기도",
+        "sigungu": "군포시",
+        "scope": "local"
+      },
+      "postedDate": "2025-12-23",
+      "apply": {
+        "status": "unknown",
+        "startDate": null,
+        "startTime": null,
+        "endDate": null,
+        "endTime": null,
+        "raw": "2026년 상반기 예정"
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 19,
+        "ageMax": 39,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인",
+        "ageSure": true,
+        "ageBasis": "군포시에 1년 이상 주민등록을 두고 계속 거주중인 만19세 – 만39세 청년"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170518&bnefType=all&svcId=402000000146",
+      "applyUrl": null,
+      "summary": "학자금대출 조기상환을 위한 납입금 일부를 지원합니다.",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "❍ 사 업 명: 청년 학자금대출 장기연체자 지원사업\n❍ 사업기간: 2026년 상반기 예정\n❍ 추진방법: 공개모집\n❍ 사업내용 : 장기연체자 신용회복 지원, 장기연체자 학자금 상환 지원\n□ 장기연체자 학자금상환 지원\n- 지원액: 채무액 범위 내 최대 100만원\n- 주요내용: 부실채무를 꾸준히 변제한 청년의 경제적 재기를 위한 학자금 조기 상환 지원\n- 추진방법: 시에서 학자금 대출 원리금 일부를 지원\n※ 한국장학재단에 소요금액 교부[개인계좌로 지급되지 않음]\n- 예산액: 15,000천원(이차보전금)"
+        },
+        {
+          "label": "신청 방법",
+          "value": "기타 온라인신청"
+        },
+        {
+          "label": "문의",
+          "value": "군포시청 아동청소년과 청년팀/031-390-0567"
+        }
+      ]
+    },
+    {
+      "id": "gov24:402000000147",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "청년 학자금대출 장기연체자 신용회복 지원",
+      "org": "경기도 군포시",
+      "kind": "현금",
+      "region": {
+        "sido": "경기도",
+        "sigungu": "군포시",
+        "scope": "local"
+      },
+      "postedDate": "2025-12-23",
+      "apply": {
+        "status": "unknown",
+        "startDate": null,
+        "startTime": null,
+        "endDate": null,
+        "endTime": null,
+        "raw": "2026년 상반기 예정"
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 19,
+        "ageMax": 39,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인",
+        "ageSure": true,
+        "ageBasis": "군포시에 1년 이상 주민등록을 두고 계속 거주중인 만19세 – 만39세 청년"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170519&bnefType=all&svcId=402000000147",
+      "applyUrl": null,
+      "summary": "청년 학자금대출 장기연체자 신용회복을 지원합니다.",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "❍ 사 업 명: 청년 학자금대출 장기연체자 지원사업\n❍ 사업기간: 2026년 상반기 예정\n❍ 추진방법: 공개모집\n❍ 사업내용 : 장기연체자 신용회복 지원, 장기연체자 학자금 상환 지원\n□ 장기연체자 신용회복 지원\n- 지원액: 채무액 범위 내 최대 100만원\n- 주요내용: 신용도판단정보를 해제하기 위한 분활상환약정 체결 시 필요한 초입금 및 원리금 지원으로 신용회복 기회 제공\n- 추진방법: 시에서 원리금 일부 지원, 한국장학재단은 신용도판단정보 등록 해제 및 대상자와 분할상환약정(지연배상금 전액 감면) 체결\n※ 한국장학재단에 소요금액 교부[개인계좌로 지급되지 않음]\n- 예산액: 15,000천원(이차보전금)"
+        },
+        {
+          "label": "신청 방법",
+          "value": "기타 온라인신청"
+        },
+        {
+          "label": "문의",
+          "value": "군포시청 아동청소년과 청년팀/031-390-0567"
         }
       ]
     },
@@ -14131,6 +14387,57 @@
         {
           "label": "문의",
           "value": "충주시/0000"
+        }
+      ]
+    },
+    {
+      "id": "gov24:439000000882",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "미취업 청년 어학·자격증 취득 지원",
+      "org": "충청북도 충주시",
+      "kind": "현금",
+      "region": {
+        "sido": "충청북도",
+        "sigungu": "충주시",
+        "scope": "local"
+      },
+      "postedDate": "2025-12-23",
+      "apply": {
+        "status": "date",
+        "startDate": "2026-01-01",
+        "startTime": null,
+        "endDate": "2026-11-30",
+        "endTime": null,
+        "raw": "2026.01.01~2026.11.30"
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 19,
+        "ageMax": 39,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인",
+        "ageSure": true,
+        "ageBasis": "(연령기준) 19~39세(1987.1.1.~2007.12.31.)"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170430&bnefType=all&svcId=439000000882",
+      "applyUrl": null,
+      "summary": "충주시 거주 19~39세 미취업 청년 어학·자격증 취득 지원",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "○ 충주시 거주 19~39세 미취업 청년들의 어학·자격증 취득을 위한 수강료 1인 연 최대 30만원 지원\n※ 지원분야 : 어학·자격시험 907종(자세한 사항은 충주시청 홈페이지 내 공고문 참고)"
+        },
+        {
+          "label": "신청 방법",
+          "value": "정부24온라인신청||방문신청"
+        },
+        {
+          "label": "문의",
+          "value": "충주시 기획예산과/043-850-5262"
         }
       ]
     },
@@ -34207,6 +34514,57 @@
       ]
     },
     {
+      "id": "gov24:650000001095",
+      "source": "gov24",
+      "category": "benefit",
+      "title": "제주특별자치도 학자금 대출 신용회복 지원",
+      "org": "제주특별자치도",
+      "kind": "현금(융자)",
+      "region": {
+        "sido": "제주특별자치도",
+        "sigungu": null,
+        "scope": "local"
+      },
+      "postedDate": "2024-06-18",
+      "apply": {
+        "status": "unknown",
+        "startDate": null,
+        "startTime": null,
+        "endDate": null,
+        "endTime": null,
+        "raw": "접수기관 별 상이"
+      },
+      "announce": null,
+      "documentsRaw": null,
+      "eligibility": {
+        "ageMin": 19,
+        "ageMax": 39,
+        "ageKnown": true,
+        "note": "나이 외 자격은 원문에서 확인",
+        "ageSure": true,
+        "ageBasis": "신청일 기준 6개월 이전부터 제주도에 주민등록이 되어 있는 19세~39세 청년으로 한국장학재단 학자금 대출로 한국신용정보원에 신용유의자로 등록된 자"
+      },
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2121707&bnefType=all&svcId=650000001095",
+      "applyUrl": null,
+      "summary": "신용유의자 해제를 위한 분할상환 약정 체결 시 필요한 초입금(채무금액의 10%)지원",
+      "changed": null,
+      "noticeUrl": null,
+      "facts": [
+        {
+          "label": "지원 내용",
+          "value": "○ 한국장학재단과의 분할상환약정체결을 위한 초입금(채무금액의 10%) 지원\n○ 초입금 지원으로 완제 여부와 상관없이 신용유의정보 등록해제"
+        },
+        {
+          "label": "신청 방법",
+          "value": "직접입력"
+        },
+        {
+          "label": "문의",
+          "value": "교육정책협력과/0647103825"
+        }
+      ]
+    },
+    {
       "id": "gov24:650000001105",
       "source": "gov24",
       "category": "benefit",
@@ -44410,7 +44768,7 @@
   ],
   "regional": {
     "status": "ok",
-    "fetchedAt": "2027-01-01T02:00:05+09:00",
+    "fetchedAt": "2027-01-01T05:30:05+09:00",
     "items": [
       {
         "id": "myhome:21743",
